@@ -4,7 +4,8 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 
 - **Sources searched:** [Skills Directory](https://www.skillsdirectory.com), [skills.sh](https://www.skills.sh), [claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection), GitHub and PyPI.
 - **Updated:** 5 November 2026. The 19 requested repositories were enumerated directly through GitHub. Existing star counts (★), install counts and older links are retained from the original README and were not revalidated.
-- **Expanded catalog:** 1,593 individually listed file-based skills from all 19 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](#16-requested-repositories-complete-individual-skill-catalog).
+- **16 December 2026 update:** Caveman, UI UX Pro Max and Brad Bonanno's claude-video added as catalog repositories 16.20–16.22, and 103 rows from Caveman, UI UX Pro Max, claude-video, Superpowers, Ponytail and ECC placed into the phase sections 1–13. Every newly placed skill was scanned with NVIDIA SkillSpector and Cisco AI Skill Scanner; see [Security scans](#security-scans-16-december-2026).
+- **Expanded catalog:** 1,623 individually listed file-based skills from 22 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](#16-requested-repositories-complete-individual-skill-catalog).
 - **Installed (reported)** = marked installed in the original README; this update does not inspect your Claude installation. Public source matches and unresolved origins are documented in section 15.
 - **Original live doc (not updated by this file):** [Software Lifecycle Skills Map](https://claude.ai/artifact/MwEpaymtTqYx4GGyufkgxj)
 
@@ -45,6 +46,9 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 | User Personas & Behavior | Personas, jobs-to-be-done, success metrics, analytics plan | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/user-personas-behavior/SKILL.md) |
 | Technical Feasibility Study | Go/no-go recommendation with evidence | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/technical-feasibility-study/SKILL.md) |
 | Project Plan | Scope, milestones, RACI, timeline, work breakdown | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/project-plan/SKILL.md) |
+| product-lens (ECC) | Tests the why before you build: YC-style product questions and founder review | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/product-lens/SKILL.md) |
+| council (ECC) | Four voices argue a hard decision or go/no-go call before you commit | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/council/SKILL.md) |
+| market-research (ECC) | Market, competitor and industry research with sources | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/market-research/SKILL.md) |
 
 ## 2. Planning & specification
 
@@ -71,6 +75,10 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | Implementation plan | Plan (kdlbs, 901★) | Plan and work orders from approved requirements | [SKILL.md](https://github.com/kdlbs/kandev/blob/main/.agents/skills/plan/SKILL.md) |
 | Implementation plan | PRD to Plan (galyarderlabs) | Turns a PRD into a multi-phase build plan | [SKILL.md](https://github.com/galyarderlabs/galyarder-framework/blob/main/integrations/antigravity/prd-to-plan/SKILL.md) |
 | Feature design | Technical Blueprint | Detailed technical design per feature | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/technical-blueprint/SKILL.md) |
+| Implementation plan | writing-plans (Superpowers) | Turns a spec into a step-by-step plan before any code is touched | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md) |
+| Implementation plan | blueprint (ECC) | One-line goal to a multi-session, multi-agent build plan | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/blueprint/SKILL.md) |
+| Feature design | product-capability (ECC) | Turns PRD intent into an implementation-ready capability plan | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/product-capability/SKILL.md) |
+| TRD | api-design (ECC) | REST API conventions: naming, status codes, pagination, errors, versioning | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/api-design/SKILL.md) |
 
 ## 3. Prompting & agent workflow
 
@@ -80,6 +88,34 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | GSD Map Codebase (10k★) | Parallel agents document an existing codebase before changes | [SKILL.md](https://github.com/open-gsd/gsd-core/blob/next/skills/gsd-map-codebase/SKILL.md) |
 | Feature Tracking | Feature-level memory across coding sessions | [SKILL.md](https://github.com/sickn33/antigravity-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/feature-tracking/SKILL.md) |
 | skill-creator | Builds and tests your own custom skills | Installed (reported) · [SKILL.md](https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/skill-creator/SKILL.md) |
+| using-superpowers (Superpowers) | Starts every session by finding and using the right skill first | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md) |
+| executing-plans (Superpowers) | Works through a written plan yourself, step by step | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans/SKILL.md) |
+| subagent-driven-development (Superpowers) | Runs a plan's independent tasks through subagents | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md) |
+| dispatching-parallel-agents (Superpowers) | Splits two or more independent tasks across parallel agents | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents/SKILL.md) |
+| using-git-worktrees (Superpowers) | Isolated workspace for each feature with git worktrees | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md) |
+| writing-skills (Superpowers) | Writes, edits and tests new skills | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/SKILL.md) |
+| diagnosing-superpowers (Superpowers) | Explains why a Superpowers session went wrong | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/diagnosing-superpowers/SKILL.md) |
+| caveman (Caveman) | Terse replies that keep every technical fact; saves output tokens | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman/SKILL.md) |
+| ultracave (Caveman) | Maximum compression version of caveman | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/ultracave/SKILL.md) |
+| megacave (Caveman) | Caveman in Classical Chinese for the fewest characters | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/megacave/SKILL.md) |
+| cavecrew (Caveman) | Hands search, small edits and diff review to compressed subagents | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/cavecrew/SKILL.md) |
+| caveman-explore (Caveman) | Read-only code explorer that returns file:line answers only | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-explore/SKILL.md) |
+| investigate-first (Caveman) | Ranks evidence for an unclear failure before any edit | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/investigate-first/SKILL.md) |
+| caveman-compress (Caveman) | Compresses CLAUDE.md or notes to save input tokens; keeps a backup | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-compress/SKILL.md) |
+| caveman-stats (Caveman) | Shows token use for the current session | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-stats/SKILL.md) |
+| caveman-help (Caveman) | Quick reference for the caveman skills | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-help/SKILL.md) |
+| ponytail (Ponytail) | Lazy senior dev mode: smallest change that fully solves the task | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail/SKILL.md) |
+| ponytail-task-to-pr (Ponytail) | Task to GitHub PR, then review and fix rounds; pushes and posts, so run only when you mean it | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-task-to-pr/SKILL.md) |
+| ponytail-help (Ponytail) | Quick reference for ponytail levels and commands | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-help/SKILL.md) |
+| ponytail-gain (Ponytail) | Shows ponytail's measured savings | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-gain/SKILL.md) |
+| prompt-optimizer (ECC) | Improves a draft prompt and matches it to the right skills | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/prompt-optimizer/SKILL.md) |
+| search-first (ECC) | Searches npm, PyPI, MCP servers and skills before writing new code | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/search-first/SKILL.md) |
+| strategic-compact (ECC) | Suggests when to compact context during long tasks | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/strategic-compact/SKILL.md) |
+| context-budget (ECC) | Checks how much context is left | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/context-budget/SKILL.md) |
+| token-budget-advisor (ECC) | Offers short, medium or full answers with token estimates | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/token-budget-advisor/SKILL.md) |
+| agentic-engineering (ECC) | Eval-first work, task splitting and cost-aware model choice | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/agentic-engineering/SKILL.md) |
+| continuous-learning-v2 (ECC) | Learns patterns from your sessions through hooks | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/continuous-learning-v2/SKILL.md) |
+| skill-stocktake (ECC) | Audits your installed skills and commands for quality | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/skill-stocktake/SKILL.md) |
 
 ## 4. Design & branding
 
@@ -98,6 +134,13 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | Brand Kit Print Collateral | Flyers and print: trim, bleed, colour specs | [SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-kit-print-collateral/SKILL.md) |
 | Logo Outro | Animated logo endings for videos | [SKILL.md](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-logo-outro/SKILL.md) |
 | canvas-design | Static posters and visuals as PNG/PDF | Installed (reported) · [SKILL.md](https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/canvas-design/SKILL.md) |
+| ui-ux-pro-max (UI UX Pro Max) | Design intelligence for web, mobile and desktop: styles, palettes, fonts, UX rules by stack | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/ui-ux-pro-max/SKILL.md) |
+| design (UI UX Pro Max) | Brand identity, tokens, logos, corporate identity, banners and icons in one skill | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/design/SKILL.md) |
+| design-system (UI UX Pro Max) | Three-layer design tokens, component specs and CSS variables | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/design-system/SKILL.md) |
+| brand (UI UX Pro Max) | Brand voice, visual identity, messaging and style guides | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/brand/SKILL.md) |
+| ui-styling (UI UX Pro Max) | shadcn/ui and Tailwind interfaces with accessible components | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/ui-styling/SKILL.md) |
+| slides (UI UX Pro Max) | HTML presentations with Chart.js and design tokens | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/slides/SKILL.md) |
+| frontend-design-direction (ECC) | Sets a design direction before production UI work | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/frontend-design-direction/SKILL.md) |
 
 ## 5. Build & development
 
@@ -114,6 +157,24 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | Rescue | Tech Debt Tracker (25k★) | Scores debt severity and tracks trends | [SKILL.md](https://github.com/alirezarezvani/claude-skills/blob/main/.gemini/skills/tech-debt-tracker/SKILL.md) |
 | Rescue | Legacy Modernizer (11.7k★) | Replaces bad parts gradually while the app runs | [SKILL.md](https://github.com/Jeffallan/claude-skills/blob/main/skills/legacy-modernizer/SKILL.md) |
 | Rescue | Refactor (~70k★) | Splits a restructure into correctly sized steps | [SKILL.md](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/refactor/SKILL.md) |
+| Build | systematic-debugging (Superpowers) | Finds the root cause of a bug before proposing a fix | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md) |
+| Build | finishing-a-development-branch (Superpowers) | Decides how to merge or wrap up a finished branch | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch/SKILL.md) |
+| Build | lean-build (Caveman) | Builds a feature with strict scope and a clear stop point | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/lean-build/SKILL.md) |
+| Build | surgical-patch (Caveman) | Fixes a bug at the narrowest layer, with regression proof | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/surgical-patch/SKILL.md) |
+| Build | migration (Caveman) | Reversible schema, data, API or dependency migrations | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/migration/SKILL.md) |
+| Build | caveman-commit (Caveman) | Short Conventional Commits messages | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-commit/SKILL.md) |
+| Build | orch-build-mvp (ECC) | Builds a working MVP from a PRD or design doc in thin slices | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/orch-build-mvp/SKILL.md) |
+| Build | orch-fix-defect (ECC) | Bug fix through a failing test, fix, review and gated commit | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/orch-fix-defect/SKILL.md) |
+| Build | react-patterns (ECC) | React 18/19 hooks, Suspense and component boundaries | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/react-patterns/SKILL.md) |
+| Build | typescript-patterns (ECC) | Strict, type-safe TypeScript | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/typescript-patterns/SKILL.md) |
+| Build | vite-patterns (ECC) | Vite config, plugins, env variables and proxy setup | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/vite-patterns/SKILL.md) |
+| Build | postgres-patterns (ECC) | Postgres schema, indexing, queries and security | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/postgres-patterns/SKILL.md) |
+| Build | backend-patterns (ECC) | Backend architecture, APIs and database tuning | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/backend-patterns/SKILL.md) |
+| Build | database-migrations (ECC) | Safe, reversible database migrations | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/database-migrations/SKILL.md) |
+| Build | api-connector-builder (ECC) | New API connector that copies your repo's existing pattern | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/api-connector-builder/SKILL.md) |
+| Rescue | safe-refactor (Caveman) | Restructures code without changing behaviour | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/safe-refactor/SKILL.md) |
+| Rescue | orch-refine-code (ECC) | Behaviour-preserving refactor with tests green before and after | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/orch-refine-code/SKILL.md) |
+| Rescue | ponytail-debt (Ponytail) | Lists every shortcut left in the code as a debt ledger | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-debt/SKILL.md) |
 
 ## 6. Kenya integrations
 
@@ -161,6 +222,16 @@ All community projects: test on sandbox keys only.
 | n8n-validation-expert | Validation expert in n8n; see definition | Source candidate for original n8n bundle · [SKILL.md](https://github.com/czlonkowski/n8n-skills/blob/e037563e101749e630e6688d121d04529fe6ee7b/skills/n8n-validation-expert/SKILL.md) |
 | n8n-workflow-patterns | Workflow patterns in n8n; see definition | Source candidate for original n8n bundle · [SKILL.md](https://github.com/czlonkowski/n8n-skills/blob/e037563e101749e630e6688d121d04529fe6ee7b/skills/n8n-workflow-patterns/SKILL.md) |
 | using-n8n-mcp-skills | Using n8n mcp skills in n8n; see definition | Source candidate for original n8n bundle · [SKILL.md](https://github.com/czlonkowski/n8n-skills/blob/e037563e101749e630e6688d121d04529fe6ee7b/skills/using-n8n-mcp-skills/SKILL.md) |
+| cost-aware-llm-pipeline (ECC) | Model routing by task, budgets and retries to cut LLM cost | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/cost-aware-llm-pipeline/SKILL.md) |
+| prompt-caching-strategy (ECC) | Raises prompt cache hits to lower API cost and latency | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/prompt-caching-strategy/SKILL.md) |
+| mcp-server-patterns (ECC) | MCP servers with the Node/TypeScript SDK | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/mcp-server-patterns/SKILL.md) |
+| eval-harness (ECC) | Defines evals before and after AI-written changes | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/eval-harness/SKILL.md) |
+| caveman-setup (Caveman) | Routes an app's LLM calls through the Caveman Cloud gateway to measure spend; sends traffic to a third party | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-setup/SKILL.md) |
+| caveman-discover (Caveman) | Labels each LLM workflow so Caveman Cloud groups spend by workflow | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-discover/SKILL.md) |
+| caveman-evidence-review (Caveman) | Read-only review of Caveman Cloud cost, traces and errors | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-evidence-review/SKILL.md) |
+| caveman-learn (Caveman) | Applies token-saving fixes from a Caveman report, with consent per edit | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-learn/SKILL.md) |
+| caveman-optimize (Caveman) | Evaluates a Caveman optimisation against a baseline | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-optimize/SKILL.md) |
+| caveman-manage (Caveman) | Starts, approves or rolls back Caveman Cloud experiments | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-manage/SKILL.md) |
 
 ## 8. SaaS & subscriptions
 
@@ -187,6 +258,7 @@ Three layers: separate each customer's data (multi-tenancy), charge them (subscr
 | Pricing | Free Tier Strategy (~46k★) | Free tiers that convert to paid | [SKILL.md](https://github.com/sickn33/antigravity-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/free-tier-strategy/SKILL.md) |
 | Pricing | Pricing Page (~99k★) | Pricing page with tiers and feature comparison | [SKILL.md](https://github.com/nexu-io/open-design/blob/main/design-templates/pricing-page/SKILL.md) |
 | Metrics | KPI Dashboard Design (~46k★) | MRR, churn and usage dashboards | [SKILL.md](https://github.com/sickn33/antigravity-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kpi-dashboard-design/SKILL.md) |
+| Billing | customer-billing-ops (ECC) | Subscriptions, refunds, churn triage and billing-portal recovery | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/customer-billing-ops/SKILL.md) |
 
 **Per-feature subscriptions:** store each plan's allowed features as rows (an entitlements table), check them with a feature-gating skill on every gated screen and API, and let the billing skill (Stripe or M-Pesa Ratiba) update the plan when payment succeeds or lapses.
 
@@ -217,6 +289,20 @@ Stigg and Recur are paid third-party services; your own saas-entitlements skill 
 | Web Quality Audit | Performance, accessibility, SEO, best practice | [SKILL.md](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-quality-audit/SKILL.md) |
 | WCAG Audit Patterns (40k★) | Accessibility audit against WCAG 2.2 | [SKILL.md](https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md) |
 | SEO Audit (30k★) | Finds and fixes SEO issues | [SKILL.md](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/seo-audit/SKILL.md) |
+| test-driven-development (Superpowers) | Writes the failing test before the code | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md) |
+| verification-before-completion (Superpowers) | Runs checks and shows proof before saying work is done | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md) |
+| requesting-code-review (Superpowers) | Asks for review before merging | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md) |
+| receiving-code-review (Superpowers) | Checks review feedback before acting on it | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md) |
+| ponytail-review (Ponytail) | Plain-English review of a change: logic, safety, load, tests, speed | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-review/SKILL.md) |
+| ponytail-audit (Ponytail) | Whole-repo quality audit, ranked; changes nothing | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-audit/SKILL.md) |
+| caveman-review (Caveman) | One line per review finding: place, problem, fix | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-review/SKILL.md) |
+| verify-and-stop (Caveman) | Proves work meets its acceptance checks without adding scope | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/verify-and-stop/SKILL.md) |
+| tdd-workflow (ECC) | Test-first workflow: fail, pass, refactor | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/tdd-workflow/SKILL.md) |
+| e2e-testing (ECC) | Playwright end-to-end tests and CI | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/e2e-testing/SKILL.md) |
+| react-testing (ECC) | React Testing Library with Vitest or Jest and MSW | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/react-testing/SKILL.md) |
+| browser-qa (ECC) | Checks the live UI in a browser after deploy | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/browser-qa/SKILL.md) |
+| santa-method (ECC) | Two independent reviewers must both pass the work | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/santa-method/SKILL.md) |
+| production-audit (ECC) | Production-readiness audit before or after launch | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/production-audit/SKILL.md) |
 
 ## 10. Security & data protection
 
@@ -230,6 +316,12 @@ Stigg and Recur are paid third-party services; your own saas-entitlements skill 
 | Data Privacy Compliance (30k★) | GDPR-style privacy compliance (base for Kenya DPA 2019) | [SKILL.md](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md) |
 | GDPR Data Handling (46k★) | Consent, data subject rights, retention in code | [SKILL.md](https://github.com/sickn33/antigravity-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gdpr-data-handling/SKILL.md) |
 | /security-review | Built-in Claude Code command reviewing branch changes | Built in |
+| security-review (ECC) | Checklist for auth, user input, secrets and payments | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/security-review/SKILL.md) |
+| security-scan (ECC) | Scans your .claude folder for risky settings | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/security-scan/SKILL.md) |
+| agent-security-hardening (ECC) | Hardening for agents that read untrusted content or hold credentials | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/agent-security-hardening/SKILL.md) |
+| web-perimeter-owasp-2025-audit (ECC) | Passive web audit mapped to OWASP Top 10:2025 | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/web-perimeter-owasp-2025-audit/SKILL.md) |
+| safety-guard (ECC) | Blocks destructive commands while an agent works | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/safety-guard/SKILL.md) |
+| mcp-dependency-review (ECC) | Checks MCP config for unpinned packages before you approve it | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/mcp-dependency-review/SKILL.md) |
 
 ## 11. Deployment, monitoring & operations
 
@@ -243,6 +335,10 @@ Stigg and Recur are paid third-party services; your own saas-entitlements skill 
 | Disaster Recovery Plan | Backups, recovery targets, failover | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/disaster-recovery-plan/SKILL.md) |
 | Technical Runbook | On-call operations manual | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/technical-runbook/SKILL.md) |
 | Incident Postmortem | Blameless root-cause analysis | [SKILL.md](https://github.com/fattain-naime/engineering-docs/blob/main/skills/incident-postmortem/SKILL.md) |
+| docker-patterns (ECC) | Docker and Compose for local dev and hardened containers | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/docker-patterns/SKILL.md) |
+| canary-watch (ECC) | Checks deployed URLs after each release | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/canary-watch/SKILL.md) |
+| github-ops (ECC) | Issues, PRs, CI and releases on GitHub | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/github-ops/SKILL.md) |
+| git-workflow (ECC) | Branching and commit conventions | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/git-workflow/SKILL.md) |
 
 ## 12. Documentation, user guides & demo videos
 
@@ -261,6 +357,9 @@ Stigg and Recur are paid third-party services; your own saas-entitlements skill 
 | Video | remotion-video | Programmatic React/Remotion video creation | Installed (reported) · [Matching-name archived SKILL.md](https://github.com/majiayu000/claude-skill-registry-data/blob/a21980a5b576646393ed574f158d7dd92fae4c3f/data/remotion-video/SKILL.md); installed provenance unconfirmed |
 | Video | ffmpeg-video | Video processing | Installed (reported); exact source unresolved · [Related ffmpeg-video-editor](https://github.com/sundial-org/awesome-openclaw-skills/blob/b80cde2ef85241dd4fd54a1b934f5e22835f78ba/skills/ffmpeg-video-editor/SKILL.md) |
 | Video | video-making | Video production | Installed (reported); exact source unresolved · [Related video-editing](https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/skills/video-editing/SKILL.md) |
+| Developers | code-tour (ECC) | Step-by-step code walkthroughs pinned to real files and lines | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/code-tour/SKILL.md) |
+| Video | watch (claude-video) | Lets the agent watch a video from a link or file: frames, transcript, answers | [SKILL.md](https://github.com/bradautomates/claude-video/blob/03ceb42f7fa2c4439aca01752118044baabffb8f/skills/watch/SKILL.md) |
+| Video | remotion-video-creation (ECC) | Remotion rules for React video | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/remotion-video-creation/SKILL.md) |
 
 ## 13. Reverse engineering & umbrella collections
 
@@ -275,6 +374,11 @@ Stigg and Recur are paid third-party services; your own saas-entitlements skill 
 | claude-skills-collection | Curated index of official and community skills | [GitHub](https://github.com/abubakarsiddik31/claude-skills-collection) |
 | Anthropic skills (official) | Official Anthropic skills | [GitHub](https://github.com/anthropics/skills) |
 | Stripe AI skills (official) | Official Stripe skills | [GitHub](https://github.com/stripe/ai) |
+| affaan-m/ECC | Everything Claude Code: 300+ skills for workflow, build, ops and verification; full list in 16.3 | [GitHub](https://github.com/affaan-m/ECC) |
+| obra/superpowers | Brainstorm, plan, build, review and verify workflow; full list in 16.14 | [GitHub](https://github.com/obra/superpowers) |
+| DietrichGebert/ponytail | Smallest-change coding and plain-English reviews; full list in 16.4 | [GitHub](https://github.com/DietrichGebert/ponytail) |
+| JuliusBrussee/caveman | Token-saving voice, subagents and Caveman Cloud spend tools; full list in 16.20 | [GitHub](https://github.com/JuliusBrussee/caveman) |
+| nextlevelbuilder/ui-ux-pro-max-skill | UI/UX design intelligence plus brand, design-system and slides skills; full list in 16.21 | [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 
 ## 14. Gaps to fill with your own skills
 
@@ -307,7 +411,7 @@ These links identify public definitions or clearly labelled candidates. “Insta
 
 ## 16. Requested repositories: complete individual skill catalog
 
-This section expands all 19 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
+This section expands all 22 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
 
 Copies for different agents and translations are grouped under the same logical skill. Every additional SKILL.md path is separately linked in each repository’s “Additional platform and language copies” table. Same-named skills in different plugin paths remain separate entries. Test fixtures are excluded. Commands are labelled separately from standalone skills.
 
@@ -334,8 +438,11 @@ Copies for different agents and translations are grouped under the same logical 
 | [morluto/rea](https://github.com/morluto/rea) | 5 | Reverse engineering and investigation tooling | [16.17](#repo-17) |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 33 | Official marketplace skills and included third-party plugins | [16.18](#repo-18) |
 | [android/skills](https://github.com/android/skills) | 36 | Android implementation, testing, performance and platform migrations | [16.19](#repo-19) |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 22 | Token-saving replies, compressed subagents, careful build modes and Caveman Cloud spend tools | [16.20](#repo-20) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 7 | UI/UX design intelligence, brand, design systems, banners and slides | [16.21](#repo-21) |
+| [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | 1 | Lets the agent watch a video from a link or file | [16.22](#repo-22) |
 
-**Total: 1,593 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
+**Total: 1,623 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
 
 <a id="repo-1"></a>
 
@@ -1466,6 +1573,26 @@ Includes root skills and platform-only or translation-only definitions. A transl
 
 </details>
 
+**Newer skills since the snapshot.** ECC commit [bf100d5](https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f) (checked 16 December 2026) adds these 15 root skills; `claude-devfleet` is now `devfleet`. They are not counted in the totals above.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| config-health | `skills/config-health` | Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gaps at startup, with an optional per-tool mode. Complements delivery-gate with startup soft monitoring. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/config-health/SKILL.md) |
+| devfleet | `skills/devfleet` | Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/devfleet/SKILL.md) |
+| ecc-contribution-review | `skills/ecc-contribution-review` | Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a local proposal. Use when preparing a skill contribution for review. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/ecc-contribution-review/SKILL.md) |
+| godot-patterns | `skills/godot-patterns` | Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety. Use when writing or reviewing GDScript, designing scenes, or deciding where game state should live. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/godot-patterns/SKILL.md) |
+| godot-testing | `skills/godot-testing` | Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands. Use when adding tests to a Godot project, setting up CI, or proving a change did not break the game. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/godot-testing/SKILL.md) |
+| leanrea | `skills/leanrea` | Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite databases, and JavaScript bundles while separating observed evidence from inference. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/leanrea/SKILL.md) |
+| platform-factory | `skills/platform-factory` | Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform Factory (pf) CLI, and keep its freeze lock in sync with a companion Claude Code hook. Use when a project contains .platform-factory/, when the user runs or asks about… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/platform-factory/SKILL.md) |
+| rails-security | `skills/rails-security` | Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong parameters, SQL injection, XSS and output escaping, CSRF, file uploads, API security, credentials, untrusted boundaries, and dependency scanning. Use when reviewing or writing Rails… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/rails-security/SKILL.md) |
+| roundhouse-x402 | `skills/roundhouse-x402` | Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally settle through Roundhouse's Base mainnet facilitator. Use when searching the x402 bazaar/index, vetting a payee or wallet, querying settlement or agent data, configuring… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/roundhouse-x402/SKILL.md) |
+| scientific-db-openalex-database | `skills/scientific-db-openalex-database` | OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs. Use when a task needs scholarly works from every field (not only biomedicine), or needs to resolve a DOI, PMID or OpenAlex ID to full metadata. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/scientific-db-openalex-database/SKILL.md) |
+| short-video-distribution | `skills/short-video-distribution` | Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected publishing MCP server, the… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/short-video-distribution/SKILL.md) |
+| terraform-patterns | `skills/terraform-patterns` | Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use when writing or reviewing .tf files, structuring modules or environments, configuring backends and state locking, or debugging plan drift, state, and provider… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/terraform-patterns/SKILL.md) |
+| ui-canvas | `skills/ui-canvas` | Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/ui-canvas/SKILL.md) |
+| web-perimeter-owasp-2025-audit | `skills/web-perimeter-owasp-2025-audit` | Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host), supply chain manifest exposure, git object dumping prevention (/.git/HEAD), cryptographic headers, and AI crawler boundary governance (llms.txt, robots.txt).… | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/web-perimeter-owasp-2025-audit/SKILL.md) |
+| yoruba-localization-testing | `skills/yoruba-localization-testing` | Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility. | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/yoruba-localization-testing/SKILL.md) |
+
 <a id="repo-4"></a>
 
 ### 16.4. DietrichGebert/ponytail
@@ -1494,6 +1621,12 @@ Includes root skills and platform-only or translation-only definitions. A transl
 | ponytail-review | `.openclaw/skills/ponytail-review/SKILL.md` | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/96608e078b2d5ea607c5c3b8b5a54d1c1fba6846/.openclaw/skills/ponytail-review/SKILL.md) |
 
 </details>
+
+**Newer skill since the snapshot.** Ponytail commit [c018488](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67) (checked 16 December 2026) adds one skill, not counted in the totals above. It pushes and posts on GitHub, so run it only on purpose.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| ponytail-task-to-pr | `skills/ponytail-task-to-pr` | Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls… | [SKILL.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-task-to-pr/SKILL.md) |
 
 <a id="repo-5"></a>
 
@@ -2970,9 +3103,99 @@ Includes internal plugins, external integrations and example skills present in t
 | wear-compose-m3 | `wear/wear-compose-m3` | Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) watch and wearable apps. Covers creating, updating, and migrating projects (Material 2.5 and Horologist migration) using androidx.wear.compose.material3, androidx.wear.compose.foundation, and androidx.wear.compose.navigation3,… | [SKILL.md](https://github.com/android/skills/blob/bf68e2d66a992a1e6aeb7e9263293cc23fcbf475/wear/wear-compose-m3/SKILL.md) |
 | wear-widgets | `wear/wear-widgets` | Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidget, GlanceWearWidgetService, WearWidgetDocument, Remote Compose UI primitives (RemoteColumn, RemoteRow, RemoteBox, RemoteText, RemoteImage, RemoteButton),… | [SKILL.md](https://github.com/android/skills/blob/bf68e2d66a992a1e6aeb7e9263293cc23fcbf475/wear/wear-widgets/SKILL.md) |
 
+<a id="repo-20"></a>
+
+### 16.20. JuliusBrussee/caveman
+
+[Repository](https://github.com/JuliusBrussee/caveman) · [Scanned snapshot](https://github.com/JuliusBrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97) · **22 distinct file-based skills** · Apache-2.0 (see the repository's LICENSING.md)
+
+The caveman-setup, caveman-discover, caveman-evidence-review, caveman-learn, caveman-optimize and caveman-manage skills work with Caveman Cloud, a hosted gateway that your app's LLM traffic passes through.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| cavecrew | `skills/cavecrew` | When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`. Their output is compressed, so main context lasts longer. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/cavecrew/SKILL.md) |
+| caveman | `skills/caveman` | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman", "be brief", "less tokens". Stays on until "stop caveman" or "normal mode". | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman/SKILL.md) |
+| caveman-commit | `skills/caveman-commit` | Write a Conventional Commits message compressed to intent only. Use for "write a commit", "commit message", /commit or /caveman-commit. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-commit/SKILL.md) |
+| caveman-compress | `skills/caveman-compress` | Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-compress/SKILL.md) |
+| caveman-discover | `skills/caveman-discover` | Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for "discover workflows" or breaking LLM spend down by workflow. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-discover/SKILL.md) |
+| caveman-evidence-review | `skills/caveman-evidence-review` | Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows, traces, latency, errors, routing, savings. Use when asked what Caveman found or where LLM spend goes. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-evidence-review/SKILL.md) |
+| caveman-explore | `skills/caveman-explore` | Read-only repository explorer for cold-start orientation, broad cross-file localization, or when a direct search failed. Skip it when the exact file or symbol is already named. Returns path:line citations only; its reads stay out of main context. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-explore/SKILL.md) |
+| caveman-help | `skills/caveman-help` | Quick-reference card for the three caveman skills and their commands. Trigger: /caveman-help or "caveman help". | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-help/SKILL.md) |
+| caveman-learn | `skills/caveman-learn` | Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. Use when asked to lower an agent's token cost, what caveman has saved, to trim a heavy CLAUDE.md, or to offload re-pasted context into cavemem. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-learn/SKILL.md) |
+| caveman-manage | `skills/caveman-manage` | Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use when asked to start, approve, cancel, promote or roll back a Caveman experiment. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-manage/SKILL.md) |
+| caveman-optimize | `skills/caveman-optimize` | Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or evaluate a Caveman optimization report. Needs explicit approval. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-optimize/SKILL.md) |
+| caveman-review | `skills/caveman-review` | Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, "review this PR", or "review the diff". | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-review/SKILL.md) |
+| caveman-setup | `skills/caveman-setup` | Wire a repository through the Caveman Cloud gateway so every LLM request is measured, with no behavior change. Use for "set up caveman" or adding LLM spend observability. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-setup/SKILL.md) |
+| caveman-stats | `skills/caveman-stats` | Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-stats/SKILL.md) |
+| investigate-first | `skills/investigate-first` | Diagnose ambiguous failures before editing. Use for unknown causes, intermittent behavior, performance regressions, or investigations needing evidence-ranked hypotheses. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/investigate-first/SKILL.md) |
+| lean-build | `skills/lean-build` | Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, and an explicit stop condition matter. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/lean-build/SKILL.md) |
+| megacave | `skills/megacave` | Caveman in Classical Chinese: 文言文 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until "stop caveman" or "normal mode". | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/megacave/SKILL.md) |
+| migration | `skills/migration` | Implement reversible compatibility-safe transitions. Use for schema, data, API, protocol, configuration, or dependency migrations requiring rollback and preservation proof. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/migration/SKILL.md) |
+| safe-refactor | `skills/safe-refactor` | Restructure code while preserving behavior. Use for extraction, consolidation, ownership moves, or cleanup where verification must bracket structural edits. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/safe-refactor/SKILL.md) |
+| surgical-patch | `skills/surgical-patch` | Fix bugs and small behavior changes at the narrowest responsible layer. Use when regression proof, preserved surrounding behavior, and task-relevant tests matter. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/surgical-patch/SKILL.md) |
+| ultracave | `skills/ultracave` | Caveman at maximum compression: fragments, one word when one word is enough, each fact once. Invoke only with /ultracave or /caveman ultra. Stays on until "stop caveman" or "normal mode". | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/ultracave/SKILL.md) |
+| verify-and-stop | `skills/verify-and-stop` | Prove existing work meets acceptance conditions without expanding scope. Use for validation-only tasks, completion checks, focused gate runs, and last-mile proof. | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/verify-and-stop/SKILL.md) |
+
+<details>
+<summary>Additional platform copies (6 individual paths)</summary>
+
+| Skill | Copy path | Definition |
+| --- | --- | --- |
+| cavecrew | `plugins/caveman/skills/cavecrew/SKILL.md` | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/plugins/caveman/skills/cavecrew/SKILL.md) |
+| caveman | `plugins/caveman/skills/caveman/SKILL.md` | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/plugins/caveman/skills/caveman/SKILL.md) |
+| caveman-compress | `plugins/caveman/skills/caveman-compress/SKILL.md` | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/plugins/caveman/skills/caveman-compress/SKILL.md) |
+| caveman-stats | `plugins/caveman/skills/caveman-stats/SKILL.md` | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/plugins/caveman/skills/caveman-stats/SKILL.md) |
+| megacave | `plugins/caveman/skills/megacave/SKILL.md` | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/plugins/caveman/skills/megacave/SKILL.md) |
+| ultracave | `plugins/caveman/skills/ultracave/SKILL.md` | [SKILL.md](https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/plugins/caveman/skills/ultracave/SKILL.md) |
+
+</details>
+
+<a id="repo-21"></a>
+
+### 16.21. nextlevelbuilder/ui-ux-pro-max-skill
+
+[Repository](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · [Scanned snapshot](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/220148514edcea428b28176f25f9b5e47c702db2) · **7 distinct file-based skills** · MIT
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| banner-design | `.claude/skills/banner-design` | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles:… | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/banner-design/SKILL.md) |
+| brand | `.claude/skills/brand` | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides. | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/brand/SKILL.md) |
+| design | `.claude/skills/design` | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG,… | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/design/SKILL.md) |
+| design-system | `.claude/skills/design-system` | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations. | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/design-system/SKILL.md) |
+| slides | `.claude/skills/slides` | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/slides/SKILL.md) |
+| ui-styling | `.claude/skills/ui-styling` | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns,… | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/ui-styling/SKILL.md) |
+| ui-ux-pro-max | `.claude/skills/ui-ux-pro-max` | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local… | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/ui-ux-pro-max/SKILL.md) |
+
+<details>
+<summary>Additional CLI installer copies (6 individual paths)</summary>
+
+| Skill | Copy path | Definition |
+| --- | --- | --- |
+| banner-design | `cli/assets/skills/banner-design/SKILL.md` | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/cli/assets/skills/banner-design/SKILL.md) |
+| brand | `cli/assets/skills/brand/SKILL.md` | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/cli/assets/skills/brand/SKILL.md) |
+| design | `cli/assets/skills/design/SKILL.md` | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/cli/assets/skills/design/SKILL.md) |
+| design-system | `cli/assets/skills/design-system/SKILL.md` | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/cli/assets/skills/design-system/SKILL.md) |
+| slides | `cli/assets/skills/slides/SKILL.md` | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/cli/assets/skills/slides/SKILL.md) |
+| ui-styling | `cli/assets/skills/ui-styling/SKILL.md` | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/cli/assets/skills/ui-styling/SKILL.md) |
+
+</details>
+
+<a id="repo-22"></a>
+
+### 16.22. bradautomates/claude-video
+
+[Repository](https://github.com/bradautomates/claude-video) · [Scanned snapshot](https://github.com/bradautomates/claude-video/tree/03ceb42f7fa2c4439aca01752118044baabffb8f) · **1 distinct file-based skill** · MIT, by Bradley Bonanno
+
+Needs yt-dlp and ffmpeg. It reads GEMINI, GROQ or OPENAI keys from your environment, its own config file or the current project's `.env`.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| watch | `skills/watch` | Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback), and hands the result to the agent so it can answer questions about what's in the video. With a Gemini API key, Google's agentic video… | [SKILL.md](https://github.com/bradautomates/claude-video/blob/03ceb42f7fa2c4439aca01752118044baabffb8f/skills/watch/SKILL.md) |
+
 ## 17. Inventory scope and verification
 
 - **Checked:** 5 November 2026, using GitHub repository trees and the opening metadata of every cataloged file-based skill.
+- **16 December 2026:** repositories 16.20–16.22 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
 - **Scope:** all 19 newly requested repositories. The original lifecycle map is retained; unrelated umbrella repositories already in that map were not exhaustively expanded or re-audited in this update.
 - **Completeness:** all 19 recursive tree responses reported `truncated: false`. They contained **2,378 SKILL.md paths**; **4 test-fixture paths** were excluded. The remaining paths are all linked, either in the main skill tables or their additional-copy tables.
 - **Logical skills:** **1,593** file-based entries. Platform and translated copies share an entry; distinct plugin paths keep separate entries. The installer-generated `codebase-memory` skill is additional and linked to its documented setup, since no standalone source file exists in its repository tree.
@@ -2991,3 +3214,25 @@ These paths are retained here for auditability, not counted as installable skill
 | pbakaus/impeccable | [tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md](https://github.com/pbakaus/impeccable/blob/83dc1bbe4c37636632e72a7752e9cc433e9a9901/tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md) |
 | pbakaus/impeccable | [tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md](https://github.com/pbakaus/impeccable/blob/83dc1bbe4c37636632e72a7752e9cc433e9a9901/tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md) |
 | pbakaus/impeccable | [tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md](https://github.com/pbakaus/impeccable/blob/83dc1bbe4c37636632e72a7752e9cc433e9a9901/tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md) |
+
+<a id="security-scans-16-december-2026"></a>
+### Security scans (16 December 2026)
+
+Every skill added or placed on 16 December 2026 was scanned at the commit it is pinned to, with [NVIDIA SkillSpector](https://pypi.org/project/skillspector/) 2.14.0 (static rules only, `--no-llm`) and [Cisco AI Skill Scanner](https://pypi.org/project/cisco-ai-skill-scanner/) 2.3.3 (static, YARA and behavioural analysers). Each flagged file was then read by hand. No skill was found to be malicious; the flags below are either explained false positives or behaviour worth knowing before you install.
+
+| Skill set | Skills scanned | Cisco | SkillSpector | Verdict after review |
+| --- | --- | --- | --- | --- |
+| Caveman | 22, plus the 6 plugin copies | 21 safe; `caveman-compress` HIGH | 21 low; `caveman-compress` 100 | False positive. Its "credential file" matches are the deny-list that refuses `.env` and key files, and the network call sends the file you ask it to compress to the model you chose (Claude by default, or a local Ollama). |
+| UI UX Pro Max | 7 | 4 safe; `brand`, `design` CRITICAL; `ui-ux-pro-max` HIGH | `banner-design`, `slides` 0; `ui-styling` 48; `design-system` 51; `brand` 92; `design`, `ui-ux-pro-max` 100 | False positives, plus one note. `brand` runs its own token script with Node; "jailbreak" and "secret" hits are rows of guidance in the CSV data (for example "keep secrets in .env.local") and test fixtures. Note: `design` reads image-API keys from `.env` files and sends prompts to Gemini and other image APIs, but only when you ask it for logos or icons. |
+| claude-video (`watch`) | 1 | Safe | 100 | False positive. The score comes from reading API keys and passing the environment to its local WhisperX step. Note: it reads Gemini, Groq or OpenAI keys from your environment or the project's `.env`, and needs `yt-dlp` and `ffmpeg`. |
+| Superpowers | 15 | 13 safe; `brainstorming`, `writing-skills` CRITICAL | `writing-skills` 100; `systematic-debugging` 77; `brainstorming` 52; `subagent-driven-development` 49; rest low | False positives. `brainstorming` opens a browser only when you ask, and its preview server listens on 127.0.0.1 with a key; `writing-skills` runs Graphviz `dot`; the rest are words in the instructions. |
+| Ponytail | 7 | All safe | All low | Clean. |
+| ECC (the 48 placed skills) | 48 | 44 safe; `continuous-learning-v2` CRITICAL; `tdd-workflow`, `docker-patterns`, `github-ops` HIGH | `continuous-learning-v2` 100; `remotion-video-creation` 68; `git-workflow` 52; 4 between 41 and 44; rest low (scanned in two runs, because SkillSpector stops at 32 skills per run) | False positives, plus one note. `continuous-learning-v2`'s network check is a guard that blocks private addresses; `curl \| sh` appears only in warnings telling you not to use it; the connection string and force-push examples are labelled placeholders or "bad" examples; `safety-guard` and `security-scan` list dangerous commands so they can warn about them; `remotion-video-creation` points to its own rule files and an example API call. `web-perimeter-owasp-2025-audit` sends real test requests, so point it only at sites you own. Note: when you turn on `continuous-learning-v2`, its hooks log tool use on your machine and an optional background observer calls the `claude` CLI, which uses your plan's usage. The observer is off by default. |
+
+**Real concerns to weigh before installing**
+
+- **Caveman Cloud** (`caveman-setup`, `discover`, `evidence-review`, `learn`, `optimize`, `manage`): these route your app's LLM traffic, and optionally the provider keys you store there, through the third-party gateway at caveman.so. The core Caveman skills do not.
+- **API keys in `.env` files**: claude-video's `watch` and UI UX Pro Max's `design` read keys from `.env` files to call outside APIs. Keep only the keys you mean them to use in those files.
+- **ECC `continuous-learning-v2`**: local logging hooks and an optional background observer that spends usage, as above.
+
+**Refactoring UI** was searched but not added, because four different repositories use the name. Scans of the candidates: s0xDk/refactoring-ui-skill (MIT) and jaywilburn/refactoring-ui-skill (MIT) were clean in both scanners; edisonmbli/refactoring-ui-skill (MIT) scored 47 in SkillSpector and CRITICAL in Cisco for a path-traversal rule on an output folder you choose yourself, which is a false positive; gnurio/refactoring-ui-plugin is "all rights reserved" and was not scanned.
