@@ -9,6 +9,7 @@
   <a href="docs/index.html"><b>🔎 Search every skill</b></a> &nbsp;·&nbsp;
   <a href="#phases"><b>🗺️ Phases</b></a> &nbsp;·&nbsp;
   <a href="CATALOG.md"><b>📦 Full catalog (1,637)</b></a> &nbsp;·&nbsp;
+  <a href="#your-claude-account"><b>👤 My Claude account (34)</b></a> &nbsp;·&nbsp;
   <a href="CATALOG.md#security-scans-16-december-2026"><b>🛡️ Security scans</b></a>
 </p>
 
@@ -36,6 +37,7 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 - **16 December 2026, later:** Vercel's official find-skills added to phase 3 and as catalog repository 16.24, scanned at the pinned commit.
 - **16 December 2026, animation:** GreenSock's eight official GSAP skills, Darkroom Engineering's official Lenis skill and a community React Bits skill added to phase 4 and as catalog repositories 16.25–16.27, each scanned at the pinned commit. React Bits has no free official skill, so the community one is marked as such.
 - **16 December 2026, whole-catalog scan:** the Full catalog now has a Scan column and every repository in it has been security-checked at its pinned commit. Nothing malicious was found. 185 skills carry a ❌ with the reason written beside it, such as running hooks, calling outside services, installing tools or shipping attack tooling; see [Security scans](CATALOG.md#security-scans-16-december-2026).
+- **16 December 2026, your Claude account:** the 34 skills in your Claude account added as [their own section](#your-claude-account) and catalog entry 16.28: 14 of your uploads and 20 Anthropic built-ins, all security-checked. Three carry a ❌ with the reason beside it.
 - **Expanded catalog:** 1,637 individually listed file-based skills from 29 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](CATALOG.md#16-requested-repositories-complete-individual-skill-catalog).
 - **Installed (reported)** = marked installed in the original README; this update does not inspect your Claude installation. Public source matches and unresolved origins are documented in section 15.
 - **Original live doc (not updated by this file):** [Software Lifecycle Skills Map](https://claude.ai/artifact/MwEpaymtTqYx4GGyufkgxj)
@@ -452,6 +454,64 @@ Build these with skill-creator.
 - **Kenya data protection skill:** Data Protection Act 2019 and ODPC obligations, layered on the GDPR skills.
 - **Entitlements skill:** your plan → feature table and gating pattern, so every SaaS you build handles per-feature subscriptions the same way.
 
+
+<sub>[↑ Back to phases](#phases)</sub>
+
+<a id="your-claude-account"></a>
+## 👤 Your Claude account: 34 skills
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/account-dark.svg">
+    <img src="assets/account-light.svg" alt="Your Claude account: 14 skills you uploaded and 20 built in by Anthropic, all security-checked" width="100%">
+  </picture>
+</p>
+
+Every skill in your Claude account on 16 December 2026, each placed in a phase and security-checked. The files live in [`claude-account/`](claude-account/). 14 are your own uploads. 20 are Anthropic's built-in skills: the 9 with an open Apache licence are copied here, and the 11 under Anthropic's own terms are listed by name only, because their licence doesn't allow sharing them in a public repo.
+
+### 🧑‍💻 Your uploads (14)
+
+| Skill | What it does | Phase | Scan | Files |
+| --- | --- | --- | --- | --- |
+| **brainstorming** | Explores what you want, the options and trade-offs before anything is built | 💡 01 Idea | ✅ | [SKILL.md](claude-account/my-uploads/brainstorming/SKILL.md) |
+| **gsd-prompting** | Spec-driven "Get Shit Done" method: structured build prompts and plans | 🤖 03 Prompt & agents | ✅ | [SKILL.md](claude-account/my-uploads/gsd-prompting/SKILL.md) |
+| **frontend-design** | Distinctive, production-grade web interfaces that avoid the generic AI look | 🎨 04 Design | ✅ | [SKILL.md](claude-account/my-uploads/frontend-design/SKILL.md) |
+| **n8n-code-javascript** | JavaScript for n8n Code nodes | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/my-uploads/n8n-code-javascript/SKILL.md) |
+| **n8n-code-python** | Python for n8n Code nodes | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/my-uploads/n8n-code-python/SKILL.md) |
+| **n8n-expression-syntax** | Writes and fixes n8n {{ }} expressions | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/my-uploads/n8n-expression-syntax/SKILL.md) |
+| **n8n-node-configuration** | Sets up n8n nodes correctly, field by field | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/my-uploads/n8n-node-configuration/SKILL.md) |
+| **n8n-validation-expert** | Explains and fixes n8n validation errors | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/my-uploads/n8n-validation-expert/SKILL.md) |
+| **n8n-workflow-patterns** | Proven n8n workflow shapes: webhooks, APIs, databases, AI agents, schedules | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/my-uploads/n8n-workflow-patterns/SKILL.md) |
+| **n8n-mcp-tools-expert** | How to use the n8n MCP tools well | 🧠 07 AI | ✅ | [SKILL.md](claude-account/my-uploads/n8n-mcp-tools-expert/SKILL.md) |
+| **saas-entitlements** | Plan and add-on feature gating for SaaS on Supabase, billed by M-Pesa or Stripe | 💳 08 SaaS | ✅ | [SKILL.md](claude-account/my-uploads/saas-entitlements/SKILL.md) |
+| **ffmpeg-video** | Trims, merges, converts and edits video and audio with FFmpeg | 📚 12 Docs & video | ✅ | [SKILL.md](claude-account/my-uploads/ffmpeg-video/SKILL.md) |
+| **manim-video** | 3Blue1Brown-style animated explainers with Manim | 📚 12 Docs & video | ❌ installs packages into system Python | [SKILL.md](claude-account/my-uploads/manim-video/SKILL.md) |
+| **remotion-video** | Programmatic videos with React and Remotion, rendered to MP4 | 📚 12 Docs & video | ✅ | [SKILL.md](claude-account/my-uploads/remotion-video/SKILL.md) |
+
+### 🏛️ Built in by Anthropic (20)
+
+| Skill | What it does | Phase | Scan | Files |
+| --- | --- | --- | --- | --- |
+| **deep-research** | Researches a topic across many sources and writes one report | 💡 01 Idea | ✅ | Built into your account · not copied (Anthropic licence) |
+| **built-in-browser** | How Claude uses the browser inside the desktop app | 🤖 03 Prompt & agents | ✅ | Built into your account · not copied (Anthropic licence) |
+| **chrome-browser** | How Claude works in your Chrome through the extension | 🤖 03 Prompt & agents | ✅ | Built into your account · not copied (Anthropic licence) |
+| **computer-use** | How Claude works in apps on your computer | 🤖 03 Prompt & agents | ✅ | Built into your account · not copied (Anthropic licence) |
+| **import-memory** | Brings a memory export from another AI into Claude's memory | 🤖 03 Prompt & agents | ✅ | Built into your account · not copied (Anthropic licence) |
+| **morning** | Your morning brief as a styled page, or set up on weekdays | 🤖 03 Prompt & agents | ✅ | Built into your account · not copied (Anthropic licence) |
+| **skill-creator** | Builds, tests and improves your own skills | 🤖 03 Prompt & agents | ❌ starts a background web server | [SKILL.md](claude-account/anthropic/skill-creator/SKILL.md) |
+| **algorithmic-art** | Generative art in p5.js with seeded randomness | 🎨 04 Design | ✅ | [SKILL.md](claude-account/anthropic/algorithmic-art/SKILL.md) |
+| **canvas-design** | Posters and visual art as PNG or PDF, with 54 bundled fonts | 🎨 04 Design | ✅ | [SKILL.md](claude-account/anthropic/canvas-design/SKILL.md) |
+| **android-widget-builder** | Home Screen widgets for the Claude app on Android | 🛠️ 05 Build | ✅ | Built into your account · not copied (Anthropic licence) |
+| **iphone-widget-builder** | Home and Lock Screen widgets for the Claude app on iPhone | 🛠️ 05 Build | ✅ | Built into your account · not copied (Anthropic licence) |
+| **web-artifacts-builder** | Bigger claude.ai pages with React, Tailwind and shadcn/ui | 🛠️ 05 Build | ✅ | [SKILL.md](claude-account/anthropic/web-artifacts-builder/SKILL.md) |
+| **mcp-builder** | Builds MCP servers that connect Claude to outside services | 🧠 07 AI | ✅ | [SKILL.md](claude-account/anthropic/mcp-builder/SKILL.md) |
+| **artifact-emulator** | Lets Claude see a page or design the way you will | 🧪 09 Test & review | ❌ starts a background process | Built into your account · not copied (Anthropic licence) |
+| **docs** | Editable Claude Docs that people share and comment on | 📚 12 Docs & video | ✅ | Built into your account · not copied (Anthropic licence) |
+| **docx** | Creates and edits Word documents | 📚 12 Docs & video | ✅ | [SKILL.md](claude-account/anthropic/docx/SKILL.md) |
+| **google-workspace** | Makes and edits Google Docs, Sheets and Slides in your Drive | 📚 12 Docs & video | ✅ | Built into your account · not copied (Anthropic licence) |
+| **pdf** | Reads, fills, merges, splits and makes PDFs | 📚 12 Docs & video | ✅ | [SKILL.md](claude-account/anthropic/pdf/SKILL.md) |
+| **pptx** | Creates and edits PowerPoint decks | 📚 12 Docs & video | ✅ | [SKILL.md](claude-account/anthropic/pptx/SKILL.md) |
+| **xlsx** | Creates and edits spreadsheets with working formulas | 📚 12 Docs & video | ✅ | [SKILL.md](claude-account/anthropic/xlsx/SKILL.md) |
 
 <sub>[↑ Back to phases](#phases)</sub>
 

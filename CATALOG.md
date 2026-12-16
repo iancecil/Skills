@@ -69,8 +69,9 @@ Copies for different agents and translations are grouped under the same logical 
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 8 | Official GSAP animation skills: core, timelines, ScrollTrigger, plugins, React, other frameworks, performance | [16.25](#repo-25) |
 | [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | 1 | Official Lenis smooth-scroll skill | [16.26](#repo-26) |
 | [akillness/jeo-skills](https://github.com/akillness/jeo-skills) | 1 | Community React Bits skill (only this one skill from the repository is listed) | [16.27](#repo-27) |
+| [Your Claude account](claude-account/) | 34 | Your own uploads (n8n, video, SaaS gating, design) and Anthropic's built-in skills | [16.28](#repo-28) |
 
-**Total: 1,637 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
+**Total: 1,637 distinct file-based skills** from the requested repositories, plus the 34 skills from your Claude account (16.28), plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
 
 <a id="repo-1"></a>
 
@@ -2888,10 +2889,63 @@ The official skill that ships inside the Lenis smooth-scroll library's own repos
 | --- | --- | --- | --- | --- |
 | react-bits | `.agent-skills/react-bits` | Adds, customises and contributes animated components from React Bits (text effects, backgrounds, interactive UI) with Tailwind, GSAP, Three.js and Motion | ✅ | [SKILL.md](https://github.com/akillness/jeo-skills/blob/53d7c146b63f35003af997f61b9183c5443aee6d/.agent-skills/react-bits/SKILL.md) |
 
+<a id="repo-28"></a>
+
+### 16.28. Your Claude account (34 skills)
+
+[Folder in this repo](claude-account/) · **34 skills** in your Claude account on 16 December 2026 · checked from the copies taken that day
+
+14 are your own uploads and are copied in full. Of Anthropic's 20 built-in skills, 9 carry an Apache 2.0 licence and are copied with it; the other 11 are under Anthropic's own terms, so only their names are listed here.
+
+#### Your uploads (14)
+
+| Skill | Group / path | What it does | Scan | Definition |
+| --- | --- | --- | --- | --- |
+| brainstorming | `claude-account/my-uploads/brainstorming` | Explores what you want, the options and trade-offs before anything is built | ✅ | [SKILL.md](claude-account/my-uploads/brainstorming/SKILL.md) |
+| gsd-prompting | `claude-account/my-uploads/gsd-prompting` | Spec-driven "Get Shit Done" method: structured build prompts and plans | ✅ | [SKILL.md](claude-account/my-uploads/gsd-prompting/SKILL.md) |
+| frontend-design | `claude-account/my-uploads/frontend-design` | Distinctive, production-grade web interfaces that avoid the generic AI look | ✅ | [SKILL.md](claude-account/my-uploads/frontend-design/SKILL.md) |
+| n8n-code-javascript | `claude-account/my-uploads/n8n-code-javascript` | JavaScript for n8n Code nodes | ✅ | [SKILL.md](claude-account/my-uploads/n8n-code-javascript/SKILL.md) |
+| n8n-code-python | `claude-account/my-uploads/n8n-code-python` | Python for n8n Code nodes | ✅ | [SKILL.md](claude-account/my-uploads/n8n-code-python/SKILL.md) |
+| n8n-expression-syntax | `claude-account/my-uploads/n8n-expression-syntax` | Writes and fixes n8n {{ }} expressions | ✅ | [SKILL.md](claude-account/my-uploads/n8n-expression-syntax/SKILL.md) |
+| n8n-node-configuration | `claude-account/my-uploads/n8n-node-configuration` | Sets up n8n nodes correctly, field by field | ✅ | [SKILL.md](claude-account/my-uploads/n8n-node-configuration/SKILL.md) |
+| n8n-validation-expert | `claude-account/my-uploads/n8n-validation-expert` | Explains and fixes n8n validation errors | ✅ | [SKILL.md](claude-account/my-uploads/n8n-validation-expert/SKILL.md) |
+| n8n-workflow-patterns | `claude-account/my-uploads/n8n-workflow-patterns` | Proven n8n workflow shapes: webhooks, APIs, databases, AI agents, schedules | ✅ | [SKILL.md](claude-account/my-uploads/n8n-workflow-patterns/SKILL.md) |
+| n8n-mcp-tools-expert | `claude-account/my-uploads/n8n-mcp-tools-expert` | How to use the n8n MCP tools well | ✅ | [SKILL.md](claude-account/my-uploads/n8n-mcp-tools-expert/SKILL.md) |
+| saas-entitlements | `claude-account/my-uploads/saas-entitlements` | Plan and add-on feature gating for SaaS on Supabase, billed by M-Pesa or Stripe | ✅ | [SKILL.md](claude-account/my-uploads/saas-entitlements/SKILL.md) |
+| ffmpeg-video | `claude-account/my-uploads/ffmpeg-video` | Trims, merges, converts and edits video and audio with FFmpeg | ✅ | [SKILL.md](claude-account/my-uploads/ffmpeg-video/SKILL.md) |
+| manim-video | `claude-account/my-uploads/manim-video` | 3Blue1Brown-style animated explainers with Manim | ❌ installs packages into system Python | [SKILL.md](claude-account/my-uploads/manim-video/SKILL.md) |
+| remotion-video | `claude-account/my-uploads/remotion-video` | Programmatic videos with React and Remotion, rendered to MP4 | ✅ | [SKILL.md](claude-account/my-uploads/remotion-video/SKILL.md) |
+
+#### Built in by Anthropic (20)
+
+| Skill | Group / path | What it does | Scan | Definition |
+| --- | --- | --- | --- | --- |
+| deep-research | built in, not copied | Researches a topic across many sources and writes one report | ✅ | — |
+| built-in-browser | built in, not copied | How Claude uses the browser inside the desktop app | ✅ | — |
+| chrome-browser | built in, not copied | How Claude works in your Chrome through the extension | ✅ | — |
+| computer-use | built in, not copied | How Claude works in apps on your computer | ✅ | — |
+| import-memory | built in, not copied | Brings a memory export from another AI into Claude's memory | ✅ | — |
+| morning | built in, not copied | Your morning brief as a styled page, or set up on weekdays | ✅ | — |
+| skill-creator | `claude-account/anthropic/skill-creator` | Builds, tests and improves your own skills | ❌ starts a background web server | [SKILL.md](claude-account/anthropic/skill-creator/SKILL.md) |
+| algorithmic-art | `claude-account/anthropic/algorithmic-art` | Generative art in p5.js with seeded randomness | ✅ | [SKILL.md](claude-account/anthropic/algorithmic-art/SKILL.md) |
+| canvas-design | `claude-account/anthropic/canvas-design` | Posters and visual art as PNG or PDF, with 54 bundled fonts | ✅ | [SKILL.md](claude-account/anthropic/canvas-design/SKILL.md) |
+| android-widget-builder | built in, not copied | Home Screen widgets for the Claude app on Android | ✅ | — |
+| iphone-widget-builder | built in, not copied | Home and Lock Screen widgets for the Claude app on iPhone | ✅ | — |
+| web-artifacts-builder | `claude-account/anthropic/web-artifacts-builder` | Bigger claude.ai pages with React, Tailwind and shadcn/ui | ✅ | [SKILL.md](claude-account/anthropic/web-artifacts-builder/SKILL.md) |
+| mcp-builder | `claude-account/anthropic/mcp-builder` | Builds MCP servers that connect Claude to outside services | ✅ | [SKILL.md](claude-account/anthropic/mcp-builder/SKILL.md) |
+| artifact-emulator | built in, not copied | Lets Claude see a page or design the way you will | ❌ starts a background process | — |
+| docs | built in, not copied | Editable Claude Docs that people share and comment on | ✅ | — |
+| docx | `claude-account/anthropic/docx` | Creates and edits Word documents | ✅ | [SKILL.md](claude-account/anthropic/docx/SKILL.md) |
+| google-workspace | built in, not copied | Makes and edits Google Docs, Sheets and Slides in your Drive | ✅ | — |
+| pdf | `claude-account/anthropic/pdf` | Reads, fills, merges, splits and makes PDFs | ✅ | [SKILL.md](claude-account/anthropic/pdf/SKILL.md) |
+| pptx | `claude-account/anthropic/pptx` | Creates and edits PowerPoint decks | ✅ | [SKILL.md](claude-account/anthropic/pptx/SKILL.md) |
+| xlsx | `claude-account/anthropic/xlsx` | Creates and edits spreadsheets with working formulas | ✅ | [SKILL.md](claude-account/anthropic/xlsx/SKILL.md) |
+
 ## 17. Inventory scope and verification
 
 - **Checked:** 5 November 2026, using GitHub repository trees and the opening metadata of every cataloged file-based skill.
 - **16 December 2026:** repositories 16.20–16.27 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
+- **16 December 2026, your Claude account:** 34 skills copied from your Claude account the same day and listed in 16.28; checked as described under [Your Claude account check](#your-claude-account-check-16-december-2026).
 - **16 December 2026, whole-catalog check:** every repository in section 16 has now been security-checked at its pinned commit; see [Security scans](#security-scans-16-december-2026) for the method and results. All catalog links to these repositories were checked against the pinned commits and resolve, so none needed correcting; one empty link on the search page (`example-command`) was filled in.
 - **Scope:** all 19 newly requested repositories. The original lifecycle map is retained; unrelated umbrella repositories already in that map were not exhaustively expanded or re-audited in this update.
 - **Completeness:** all 19 recursive tree responses reported `truncated: false`. They contained **2,378 SKILL.md paths**; **4 test-fixture paths** were excluded. The remaining paths are all linked, either in the main skill tables or their additional-copy tables.
@@ -2932,6 +2986,10 @@ Every skill added or placed on 16 December 2026, and every skill in catalog repo
 | React Bits (akillness/jeo-skills, community) | 1 | Safe (one info note: no licence field in the skill; the repository is MIT) | 0 | Clean. It bundles a small `fetch-docs.sh` that only reads React Bits' README, package.json or CONTRIBUTING.md from GitHub with `curl`. It allows the agent to run shell commands and edit files, as most coding skills do. |
 | Founder skills (emotixco/claude-skills-founder) | 14 | All 14 safe | All 0 | Clean. Instructions only, with no scripts, hooks or network calls. |
 | i-have-adhd (ayghri/i-have-adhd) | 1, plus the identical Cursor copy | Safe | 0 | Clean. Note: the plugin's session-start hook adds the skill's text to each session only when the file `~/.claude/.i-have-adhd-always` exists on your machine. It makes no network calls. |
+
+#### Your Claude account check (16 December 2026)
+
+All 34 skills from your Claude account were checked from the copies taken that day, with the same pattern scan used for the whole catalog plus a read of every flagged file. **Nothing malicious, no hidden instructions and no secret sending of data.** Three have a ❌: `manim-video` installs packages into the system Python, `skill-creator` starts a background web server to show test results, and `artifact-emulator` starts a background process to take its screenshots. Things that looked odd but are fine: `import-memory` mentions "ignore previous instructions" only to warn Claude against obeying such text; the widget builders hold invisible joining characters as Arabic font test data; the Office skills (`docx`, `pptx`, `xlsx`) build a small helper so LibreOffice runs in a sandbox; `web-artifacts-builder` ships an archive of shadcn/ui component source files.
 
 #### Whole-catalog check (16 December 2026)
 
