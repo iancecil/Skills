@@ -30,7 +30,7 @@ These links identify public definitions or clearly labelled candidates. “Insta
 
 ## 16. Requested repositories: complete individual skill catalog
 
-This section expands all 25 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
+This section expands all 26 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
 
 Copies for different agents and translations are grouped under the same logical skill. Every additional SKILL.md path is separately linked in each repository’s “Additional platform and language copies” table. Same-named skills in different plugin paths remain separate entries. Test fixtures are excluded. Commands are labelled separately from standalone skills.
 
@@ -63,8 +63,9 @@ Copies for different agents and translations are grouped under the same logical 
 | [s0xDk/refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill) | 1 | Refactoring UI design rules (spacing, type, colour and hierarchy) | [16.23](#repo-23) |
 | [jaywilburn/refactoring-ui-skill](https://github.com/jaywilburn/refactoring-ui-skill) | 1 | Refactoring UI design rules (spacing, type, colour and hierarchy) | [16.23](#repo-23) |
 | [edisonmbli/refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill) | 1 | Refactoring UI design rules (checked and set up as a review layer) | [16.23](#repo-23) |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | 1 | Finds and installs other agent skills from skills.sh | [16.24](#repo-24) |
 
-**Total: 1,626 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
+**Total: 1,627 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
 
 <a id="repo-1"></a>
 
@@ -2827,10 +2828,22 @@ Three separate skills distil *Refactoring UI* by Adam Wathan and Steve Schoger. 
 | refactoring-ui | [jaywilburn/refactoring-ui-skill](https://github.com/jaywilburn/refactoring-ui-skill/tree/f3421560da3d01e3162cd17d91a61933bcf79b47) | MIT, by Jason Wilburn | Refactoring UI guidance from design personality and colour theory down to spacing, shadows, mobile-first layout and copy | [SKILL.md](https://github.com/jaywilburn/refactoring-ui-skill/blob/f3421560da3d01e3162cd17d91a61933bcf79b47/skills/refactoring-ui/SKILL.md) |
 | refactoring-ui | [edisonmbli/refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill/tree/6a699669ce391c7901ca74a9935bc3641eceb496) | MIT, by Edison Li | Design rulebook and review layer: checks a page against Refactoring UI rules and sets tokens; pairs with a design generator | [SKILL.md](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/skills/refactoring-ui/SKILL.md) |
 
+<a id="repo-24"></a>
+
+### 16.24. vercel-labs/skills
+
+[Repository](https://github.com/vercel-labs/skills) · [Scanned snapshot](https://github.com/vercel-labs/skills/tree/aa68c188ed117887708f51c7cc051a837e2f955f) · **1 distinct file-based skill** · MIT, by Vercel, Inc.
+
+The official home of the `npx skills` CLI and the skills.sh directory. Its one skill runs that CLI through `npx`, which downloads the latest `skills` package from npm each time.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| find-skills | `skills/find-skills` | Helps you discover and install agent skills: checks the skills.sh leaderboard, searches with `npx skills find`, checks install counts and source before recommending, and offers to install with `npx skills add` | [SKILL.md](https://github.com/vercel-labs/skills/blob/aa68c188ed117887708f51c7cc051a837e2f955f/skills/find-skills/SKILL.md) |
+
 ## 17. Inventory scope and verification
 
 - **Checked:** 5 November 2026, using GitHub repository trees and the opening metadata of every cataloged file-based skill.
-- **16 December 2026:** repositories 16.20–16.23 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
+- **16 December 2026:** repositories 16.20–16.24 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
 - **Scope:** all 19 newly requested repositories. The original lifecycle map is retained; unrelated umbrella repositories already in that map were not exhaustively expanded or re-audited in this update.
 - **Completeness:** all 19 recursive tree responses reported `truncated: false`. They contained **2,378 SKILL.md paths**; **4 test-fixture paths** were excluded. The remaining paths are all linked, either in the main skill tables or their additional-copy tables.
 - **Logical skills:** **1,593** file-based entries. Platform and translated copies share an entry; distinct plugin paths keep separate entries. The installer-generated `codebase-memory` skill is additional and linked to its documented setup, since no standalone source file exists in its repository tree.
@@ -2864,6 +2877,7 @@ Every skill added or placed on 16 December 2026 was scanned at the commit it is 
 | Ponytail | 7 | All safe | All low | Clean. |
 | ECC (the 48 placed skills) | 48 | 44 safe; `continuous-learning-v2` CRITICAL; `tdd-workflow`, `docker-patterns`, `github-ops` HIGH | `continuous-learning-v2` 100; `remotion-video-creation` 68; `git-workflow` 52; 4 between 41 and 44; rest low (scanned in two runs, because SkillSpector stops at 32 skills per run) | False positives, plus one note. `continuous-learning-v2`'s network check is a guard that blocks private addresses; `curl \| sh` appears only in warnings telling you not to use it; the connection string and force-push examples are labelled placeholders or "bad" examples; `safety-guard` and `security-scan` list dangerous commands so they can warn about them; `remotion-video-creation` points to its own rule files and an example API call. `web-perimeter-owasp-2025-audit` sends real test requests, so point it only at sites you own. Note: when you turn on `continuous-learning-v2`, its hooks log tool use on your machine and an optional background observer calls the `claude` CLI, which uses your plan's usage. The observer is off by default. |
 | Refactoring UI (s0xDk, jaywilburn, edisonmbli) | 3 | s0xDk, jaywilburn safe; edisonmbli CRITICAL | s0xDk, jaywilburn 0; edisonmbli 47 | Clean, plus one checked flag. edisonmbli's flag is a path-traversal rule on `scripts/emit_tokens.py`, which writes tokens to an output folder you choose yourself, so it is a false positive. gnurio/refactoring-ui-plugin is "all rights reserved" and was not added. |
+| find-skills (vercel-labs/skills) | 1 | Safe (one info note: no licence field in the skill; the repository is MIT) | 12 (low) | Clean, plus one note. All 12 SkillSpector flags are the same rule: `npx skills` is run without a pinned version, so each run fetches whatever version npm has. Note: its install step uses `npx skills add <skill> -g -y`, which installs another skill for your whole user account and skips the confirmation prompt, so scan any skill it suggests before you let it install. |
 
 **Real concerns to weigh before installing**
 

@@ -8,7 +8,7 @@
 <p align="center">
   <a href="docs/index.html"><b>🔎 Search every skill</b></a> &nbsp;·&nbsp;
   <a href="#phases"><b>🗺️ Phases</b></a> &nbsp;·&nbsp;
-  <a href="CATALOG.md"><b>📦 Full catalog (1,626)</b></a> &nbsp;·&nbsp;
+  <a href="CATALOG.md"><b>📦 Full catalog (1,627)</b></a> &nbsp;·&nbsp;
   <a href="CATALOG.md#security-scans-16-december-2026"><b>🛡️ Security scans</b></a>
 </p>
 
@@ -23,7 +23,7 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 <a id="phases"></a>
 ## Phases
 
-| <a href="#1-idea--brainstorming">💡<br><b>Idea</b></a><br><sub>01 · 8 skills</sub> | <a href="#2-planning--specification">🧭<br><b>Plan</b></a><br><sub>02 · 23 skills</sub> | <a href="#3-prompting--agent-workflow">🤖<br><b>Prompt & agents</b></a><br><sub>03 · 32 skills</sub> | <a href="#4-design--branding">🎨<br><b>Design</b></a><br><sub>04 · 23 skills</sub> | <a href="#5-build--development">🛠️<br><b>Build</b></a><br><sub>05 · 29 skills</sub> | <a href="#6-kenya-integrations">🇰🇪<br><b>Kenya</b></a><br><sub>06 · 9 skills</sub> | <a href="#7-ai-integration">🧠<br><b>AI</b></a><br><sub>07 · 36 skills</sub> |
+| <a href="#1-idea--brainstorming">💡<br><b>Idea</b></a><br><sub>01 · 8 skills</sub> | <a href="#2-planning--specification">🧭<br><b>Plan</b></a><br><sub>02 · 23 skills</sub> | <a href="#3-prompting--agent-workflow">🤖<br><b>Prompt & agents</b></a><br><sub>03 · 33 skills</sub> | <a href="#4-design--branding">🎨<br><b>Design</b></a><br><sub>04 · 23 skills</sub> | <a href="#5-build--development">🛠️<br><b>Build</b></a><br><sub>05 · 29 skills</sub> | <a href="#6-kenya-integrations">🇰🇪<br><b>Kenya</b></a><br><sub>06 · 9 skills</sub> | <a href="#7-ai-integration">🧠<br><b>AI</b></a><br><sub>07 · 36 skills</sub> |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | <a href="#8-saas--subscriptions">💳<br><b>SaaS</b></a><br><sub>08 · 27 skills</sub> | <a href="#9-testing-quality--code-review">🧪<br><b>Test & review</b></a><br><sub>09 · 21 skills</sub> | <a href="#10-security--data-protection">🔒<br><b>Security</b></a><br><sub>10 · 14 skills</sub> | <a href="#11-deployment-monitoring--operations">🚀<br><b>Deploy & ops</b></a><br><sub>11 · 12 skills</sub> | <a href="#12-documentation-user-guides--demo-videos">📚<br><b>Docs & video</b></a><br><sub>12 · 16 skills</sub> | <a href="#13-reverse-engineering--umbrella-collections">🧩<br><b>Collections</b></a><br><sub>13 · 14 skills</sub> | <a href="#14-gaps-to-fill-with-your-own-skills">✍️<br><b>Your own skills</b></a><br><sub>14 · your list</sub> |
 
@@ -33,7 +33,8 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 - **Sources searched:** [Skills Directory](https://www.skillsdirectory.com), [skills.sh](https://www.skills.sh), [claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection), GitHub and PyPI.
 - **Updated:** 5 November 2026. The 19 requested repositories were enumerated directly through GitHub. Existing star counts (★), install counts and older links are retained from the original README and were not revalidated.
 - **16 December 2026 update:** Caveman, UI UX Pro Max, Brad Bonanno's claude-video and three Refactoring UI skills added as catalog repositories 16.20–16.23, and 106 rows from Caveman, Refactoring UI, UI UX Pro Max, claude-video, Superpowers, Ponytail and ECC placed into the phase sections 1–13. Every newly placed skill was scanned with NVIDIA SkillSpector and Cisco AI Skill Scanner; see [Security scans](CATALOG.md#security-scans-16-december-2026).
-- **Expanded catalog:** 1,626 individually listed file-based skills from 25 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](CATALOG.md#16-requested-repositories-complete-individual-skill-catalog).
+- **16 December 2026, later:** Vercel's official find-skills added to phase 3 and as catalog repository 16.24, scanned at the pinned commit.
+- **Expanded catalog:** 1,627 individually listed file-based skills from 26 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](CATALOG.md#16-requested-repositories-complete-individual-skill-catalog).
 - **Installed (reported)** = marked installed in the original README; this update does not inspect your Claude installation. Public source matches and unresolved origins are documented in section 15.
 - **Original live doc (not updated by this file):** [Software Lifecycle Skills Map](https://claude.ai/artifact/MwEpaymtTqYx4GGyufkgxj)
 
@@ -98,6 +99,7 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | GSD Map Codebase (10k★) | Parallel agents document an existing codebase before changes | `open-gsd/gsd-core` |  | [SKILL.md](https://github.com/open-gsd/gsd-core/blob/next/skills/gsd-map-codebase/SKILL.md) |
 | Feature Tracking | Feature-level memory across coding sessions | `sickn33/antigravity-awesome-skills` |  | [SKILL.md](https://github.com/sickn33/antigravity-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/feature-tracking/SKILL.md) |
 | skill-creator | Builds and tests your own custom skills | `anthropics/skills` |  | Installed (reported) · [SKILL.md](https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/skill-creator/SKILL.md) |
+| find-skills (Vercel, official) | Finds a skill for a task on skills.sh or with `npx skills find`, checks installs and source, then offers to install it | `vercel-labs/skills` | ✅ | [SKILL.md](https://github.com/vercel-labs/skills/blob/aa68c188ed117887708f51c7cc051a837e2f955f/skills/find-skills/SKILL.md) |
 | using-superpowers (Superpowers) | Starts every session by finding and using the right skill first | `obra/superpowers` | ✅ | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md) |
 | executing-plans (Superpowers) | Works through a written plan yourself, step by step | `obra/superpowers` | ✅ | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans/SKILL.md) |
 | subagent-driven-development (Superpowers) | Runs a plan's independent tasks through subagents | `obra/superpowers` | ✅ | [SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md) |
@@ -443,4 +445,4 @@ Build these with skill-creator.
 
 ---
 
-<p align="center"><sub>Section 15 (sources for installed entries), section 16 (the complete 1,626-skill catalog by repository), section 17 (scope and verification) and the security scan report live in <a href="CATALOG.md">CATALOG.md</a>.</sub></p>
+<p align="center"><sub>Section 15 (sources for installed entries), section 16 (the complete 1,627-skill catalog by repository), section 17 (scope and verification) and the security scan report live in <a href="CATALOG.md">CATALOG.md</a>.</sub></p>
