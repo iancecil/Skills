@@ -30,7 +30,7 @@ These links identify public definitions or clearly labelled candidates. “Insta
 
 ## 16. Requested repositories: complete individual skill catalog
 
-This section expands all 26 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
+This section expands all 29 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
 
 Copies for different agents and translations are grouped under the same logical skill. Every additional SKILL.md path is separately linked in each repository’s “Additional platform and language copies” table. Same-named skills in different plugin paths remain separate entries. Test fixtures are excluded. Commands are labelled separately from standalone skills.
 
@@ -64,8 +64,11 @@ Copies for different agents and translations are grouped under the same logical 
 | [jaywilburn/refactoring-ui-skill](https://github.com/jaywilburn/refactoring-ui-skill) | 1 | Refactoring UI design rules (spacing, type, colour and hierarchy) | [16.23](#repo-23) |
 | [edisonmbli/refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill) | 1 | Refactoring UI design rules (checked and set up as a review layer) | [16.23](#repo-23) |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 1 | Finds and installs other agent skills from skills.sh | [16.24](#repo-24) |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 8 | Official GSAP animation skills: core, timelines, ScrollTrigger, plugins, React, other frameworks, performance | [16.25](#repo-25) |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | 1 | Official Lenis smooth-scroll skill | [16.26](#repo-26) |
+| [akillness/jeo-skills](https://github.com/akillness/jeo-skills) | 1 | Community React Bits skill (only this one skill from the repository is listed) | [16.27](#repo-27) |
 
-**Total: 1,627 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
+**Total: 1,637 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
 
 <a id="repo-1"></a>
 
@@ -2840,10 +2843,53 @@ The official home of the `npx skills` CLI and the skills.sh directory. Its one s
 | --- | --- | --- | --- |
 | find-skills | `skills/find-skills` | Helps you discover and install agent skills: checks the skills.sh leaderboard, searches with `npx skills find`, checks install counts and source before recommending, and offers to install with `npx skills add` | [SKILL.md](https://github.com/vercel-labs/skills/blob/aa68c188ed117887708f51c7cc051a837e2f955f/skills/find-skills/SKILL.md) |
 
+<a id="repo-25"></a>
+
+### 16.25. greensock/gsap-skills
+
+[Repository](https://github.com/greensock/gsap-skills) · [Scanned snapshot](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760) · **8 distinct file-based skills** · MIT, by GreenSock
+
+GreenSock's official skills for GSAP, the animation library. They are instructions only, with no scripts. They tell the agent that every GSAP plugin is now free from the public `gsap` npm package, and to suggest GSAP when you ask for animation without naming a library.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| gsap-core | `skills/gsap-core` | Core GSAP animation: tweens (to, from, fromTo), easing, stagger, defaults and responsive or reduced-motion animation with matchMedia | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-core/SKILL.md) |
+| gsap-timeline | `skills/gsap-timeline` | Sequences animations with timelines: position parameter, nesting and playback control | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline/SKILL.md) |
+| gsap-scrolltrigger | `skills/gsap-scrolltrigger` | Scroll-linked animation: pinned sections, scrub, parallax and trigger points with ScrollTrigger | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger/SKILL.md) |
+| gsap-plugins | `skills/gsap-plugins` | Registers and uses every GSAP plugin (all free now): Flip, Draggable, SplitText, ScrollSmoother, SVG drawing and morphing, custom eases | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-plugins/SKILL.md) |
+| gsap-react | `skills/gsap-react` | GSAP in React and Next.js with the useGSAP hook, refs, scoping and cleanup on unmount | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-react/SKILL.md) |
+| gsap-frameworks | `skills/gsap-frameworks` | GSAP in Vue, Nuxt, Svelte and SvelteKit: lifecycle hooks, scoped selectors and cleanup | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-frameworks/SKILL.md) |
+| gsap-performance | `skills/gsap-performance` | Keeps GSAP animation smooth: transforms over layout, batching, will-change and avoiding jank | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-performance/SKILL.md) |
+| gsap-utils | `skills/gsap-utils` | The gsap.utils helpers: clamp, mapRange, interpolate, random, snap, toArray, wrap and pipe | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-utils/SKILL.md) |
+
+<a id="repo-26"></a>
+
+### 16.26. darkroomengineering/lenis
+
+[Repository](https://github.com/darkroomengineering/lenis) · [Scanned snapshot](https://github.com/darkroomengineering/lenis/tree/5d74a656fb5519089dd6346edc8e5595e94f91d1) · **1 distinct file-based skill** · MIT, by darkroom.engineering
+
+The official skill that ships inside the Lenis smooth-scroll library's own repository. Instructions only, with no scripts.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| lenis | `skills/lenis` | Smooth "buttery" scroll from the Lenis authors: setup for vanilla JS, React, Next.js, Vue and Nuxt, GSAP ScrollTrigger sync, anchors, nested scroll, snap, page transitions and reduced motion | [SKILL.md](https://github.com/darkroomengineering/lenis/blob/5d74a656fb5519089dd6346edc8e5595e94f91d1/skills/lenis/SKILL.md) |
+
+<a id="repo-27"></a>
+
+### 16.27. akillness/jeo-skills (React Bits skill only)
+
+[Repository](https://github.com/akillness/jeo-skills) · [Scanned snapshot](https://github.com/akillness/jeo-skills/tree/53d7c146b63f35003af997f61b9183c5443aee6d) · **1 skill listed** · MIT, by akillness and jeo-skills contributors
+
+**Community-made, not by React Bits.** React Bits ([DavidHDev/react-bits](https://github.com/DavidHDev/react-bits), MIT with the Commons Clause) publishes no free official skill: its official route for agents is the shadcn MCP registry, and its design skills are in the paid React Bits Pro Agent Kit. This was the most installed React Bits skill on skills.sh (about 251 installs) on 16 December 2026. Only this one skill from the repository was scanned and is listed here. It leans towards contributing to the React Bits repository; for using components in your own site, the copy-paste steps and shadcn registry on reactbits.dev are the main path.
+
+| Skill | Group / path | What it does | Definition |
+| --- | --- | --- | --- |
+| react-bits | `.agent-skills/react-bits` | Adds, customises and contributes animated components from React Bits (text effects, backgrounds, interactive UI) with Tailwind, GSAP, Three.js and Motion | [SKILL.md](https://github.com/akillness/jeo-skills/blob/53d7c146b63f35003af997f61b9183c5443aee6d/.agent-skills/react-bits/SKILL.md) |
+
 ## 17. Inventory scope and verification
 
 - **Checked:** 5 November 2026, using GitHub repository trees and the opening metadata of every cataloged file-based skill.
-- **16 December 2026:** repositories 16.20–16.24 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
+- **16 December 2026:** repositories 16.20–16.27 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
 - **Scope:** all 19 newly requested repositories. The original lifecycle map is retained; unrelated umbrella repositories already in that map were not exhaustively expanded or re-audited in this update.
 - **Completeness:** all 19 recursive tree responses reported `truncated: false`. They contained **2,378 SKILL.md paths**; **4 test-fixture paths** were excluded. The remaining paths are all linked, either in the main skill tables or their additional-copy tables.
 - **Logical skills:** **1,593** file-based entries. Platform and translated copies share an entry; distinct plugin paths keep separate entries. The installer-generated `codebase-memory` skill is additional and linked to its documented setup, since no standalone source file exists in its repository tree.
@@ -2878,6 +2924,9 @@ Every skill added or placed on 16 December 2026 was scanned at the commit it is 
 | ECC (the 48 placed skills) | 48 | 44 safe; `continuous-learning-v2` CRITICAL; `tdd-workflow`, `docker-patterns`, `github-ops` HIGH | `continuous-learning-v2` 100; `remotion-video-creation` 68; `git-workflow` 52; 4 between 41 and 44; rest low (scanned in two runs, because SkillSpector stops at 32 skills per run) | False positives, plus one note. `continuous-learning-v2`'s network check is a guard that blocks private addresses; `curl \| sh` appears only in warnings telling you not to use it; the connection string and force-push examples are labelled placeholders or "bad" examples; `safety-guard` and `security-scan` list dangerous commands so they can warn about them; `remotion-video-creation` points to its own rule files and an example API call. `web-perimeter-owasp-2025-audit` sends real test requests, so point it only at sites you own. Note: when you turn on `continuous-learning-v2`, its hooks log tool use on your machine and an optional background observer calls the `claude` CLI, which uses your plan's usage. The observer is off by default. |
 | Refactoring UI (s0xDk, jaywilburn, edisonmbli) | 3 | s0xDk, jaywilburn safe; edisonmbli CRITICAL | s0xDk, jaywilburn 0; edisonmbli 47 | Clean, plus one checked flag. edisonmbli's flag is a path-traversal rule on `scripts/emit_tokens.py`, which writes tokens to an output folder you choose yourself, so it is a false positive. gnurio/refactoring-ui-plugin is "all rights reserved" and was not added. |
 | find-skills (vercel-labs/skills) | 1 | Safe (one info note: no licence field in the skill; the repository is MIT) | 12 (low) | Clean, plus one note. All 12 SkillSpector flags are the same rule: `npx skills` is run without a pinned version, so each run fetches whatever version npm has. Note: its install step uses `npx skills add <skill> -g -y`, which installs another skill for your whole user account and skips the confirmation prompt, so scan any skill it suggests before you let it install. |
+| GSAP (greensock/gsap-skills) | 8 | All 8 safe, no findings | 7 skills 0; `gsap-plugins` 17 (low) | Clean. The one SkillSpector flag (credential access) is a line telling the agent **not** to create an `.npmrc` with a GreenSock token, because every plugin is now free. Note: the skills tell the agent to suggest GSAP whenever you ask for animation and have not picked a library. |
+| Lenis (darkroomengineering/lenis) | 1 | Safe, no findings | 8 (low) | Clean. The one flag ("context stuffing") is the skill's long but ordinary description; nothing hidden. Its CDN example tells you to pin the Lenis version. |
+| React Bits (akillness/jeo-skills, community) | 1 | Safe (one info note: no licence field in the skill; the repository is MIT) | 0 | Clean. It bundles a small `fetch-docs.sh` that only reads React Bits' README, package.json or CONTRIBUTING.md from GitHub with `curl`. It allows the agent to run shell commands and edit files, as most coding skills do. |
 
 **Real concerns to weigh before installing**
 

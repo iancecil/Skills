@@ -8,7 +8,7 @@
 <p align="center">
   <a href="docs/index.html"><b>🔎 Search every skill</b></a> &nbsp;·&nbsp;
   <a href="#phases"><b>🗺️ Phases</b></a> &nbsp;·&nbsp;
-  <a href="CATALOG.md"><b>📦 Full catalog (1,627)</b></a> &nbsp;·&nbsp;
+  <a href="CATALOG.md"><b>📦 Full catalog (1,637)</b></a> &nbsp;·&nbsp;
   <a href="CATALOG.md#security-scans-16-december-2026"><b>🛡️ Security scans</b></a>
 </p>
 
@@ -23,7 +23,7 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 <a id="phases"></a>
 ## Phases
 
-| <a href="#1-idea--brainstorming">💡<br><b>Idea</b></a><br><sub>01 · 8 skills</sub> | <a href="#2-planning--specification">🧭<br><b>Plan</b></a><br><sub>02 · 23 skills</sub> | <a href="#3-prompting--agent-workflow">🤖<br><b>Prompt & agents</b></a><br><sub>03 · 33 skills</sub> | <a href="#4-design--branding">🎨<br><b>Design</b></a><br><sub>04 · 23 skills</sub> | <a href="#5-build--development">🛠️<br><b>Build</b></a><br><sub>05 · 29 skills</sub> | <a href="#6-kenya-integrations">🇰🇪<br><b>Kenya</b></a><br><sub>06 · 9 skills</sub> | <a href="#7-ai-integration">🧠<br><b>AI</b></a><br><sub>07 · 36 skills</sub> |
+| <a href="#1-idea--brainstorming">💡<br><b>Idea</b></a><br><sub>01 · 8 skills</sub> | <a href="#2-planning--specification">🧭<br><b>Plan</b></a><br><sub>02 · 23 skills</sub> | <a href="#3-prompting--agent-workflow">🤖<br><b>Prompt & agents</b></a><br><sub>03 · 33 skills</sub> | <a href="#4-design--branding">🎨<br><b>Design</b></a><br><sub>04 · 33 skills</sub> | <a href="#5-build--development">🛠️<br><b>Build</b></a><br><sub>05 · 29 skills</sub> | <a href="#6-kenya-integrations">🇰🇪<br><b>Kenya</b></a><br><sub>06 · 9 skills</sub> | <a href="#7-ai-integration">🧠<br><b>AI</b></a><br><sub>07 · 36 skills</sub> |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | <a href="#8-saas--subscriptions">💳<br><b>SaaS</b></a><br><sub>08 · 27 skills</sub> | <a href="#9-testing-quality--code-review">🧪<br><b>Test & review</b></a><br><sub>09 · 21 skills</sub> | <a href="#10-security--data-protection">🔒<br><b>Security</b></a><br><sub>10 · 14 skills</sub> | <a href="#11-deployment-monitoring--operations">🚀<br><b>Deploy & ops</b></a><br><sub>11 · 12 skills</sub> | <a href="#12-documentation-user-guides--demo-videos">📚<br><b>Docs & video</b></a><br><sub>12 · 16 skills</sub> | <a href="#13-reverse-engineering--umbrella-collections">🧩<br><b>Collections</b></a><br><sub>13 · 14 skills</sub> | <a href="#14-gaps-to-fill-with-your-own-skills">✍️<br><b>Your own skills</b></a><br><sub>14 · your list</sub> |
 
@@ -34,7 +34,8 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 - **Updated:** 5 November 2026. The 19 requested repositories were enumerated directly through GitHub. Existing star counts (★), install counts and older links are retained from the original README and were not revalidated.
 - **16 December 2026 update:** Caveman, UI UX Pro Max, Brad Bonanno's claude-video and three Refactoring UI skills added as catalog repositories 16.20–16.23, and 106 rows from Caveman, Refactoring UI, UI UX Pro Max, claude-video, Superpowers, Ponytail and ECC placed into the phase sections 1–13. Every newly placed skill was scanned with NVIDIA SkillSpector and Cisco AI Skill Scanner; see [Security scans](CATALOG.md#security-scans-16-december-2026).
 - **16 December 2026, later:** Vercel's official find-skills added to phase 3 and as catalog repository 16.24, scanned at the pinned commit.
-- **Expanded catalog:** 1,627 individually listed file-based skills from 26 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](CATALOG.md#16-requested-repositories-complete-individual-skill-catalog).
+- **16 December 2026, animation:** GreenSock's eight official GSAP skills, Darkroom Engineering's official Lenis skill and a community React Bits skill added to phase 4 and as catalog repositories 16.25–16.27, each scanned at the pinned commit. React Bits has no free official skill, so the community one is marked as such.
+- **Expanded catalog:** 1,637 individually listed file-based skills from 29 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](CATALOG.md#16-requested-repositories-complete-individual-skill-catalog).
 - **Installed (reported)** = marked installed in the original README; this update does not inspect your Claude installation. Public source matches and unresolved origins are documented in section 15.
 - **Original live doc (not updated by this file):** [Software Lifecycle Skills Map](https://claude.ai/artifact/MwEpaymtTqYx4GGyufkgxj)
 
@@ -159,6 +160,16 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | refactoring-ui (s0xDk) | Concrete Refactoring UI rules: constrained spacing, type, colour and shadow scales, hierarchy through weight and colour, depth through light | `s0xDk/refactoring-ui-skill` | ✅ | [SKILL.md](https://github.com/s0xDk/refactoring-ui-skill/blob/48872143abb0a8feb6d9bf58e222afbd800210b0/SKILL.md) |
 | refactoring-ui (jaywilburn) | Refactoring UI guidance from design personality and colour theory down to spacing, shadows, mobile-first layout and copy | `jaywilburn/refactoring-ui-skill` | ✅ | [SKILL.md](https://github.com/jaywilburn/refactoring-ui-skill/blob/f3421560da3d01e3162cd17d91a61933bcf79b47/skills/refactoring-ui/SKILL.md) |
 | refactoring-ui (edisonmbli) | Design rulebook and review layer: checks a page against Refactoring UI rules and sets tokens; pairs with a design generator | `edisonmbli/refactoring-ui-skill` | ✅ | [SKILL.md](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/skills/refactoring-ui/SKILL.md) |
+| gsap-core (GSAP, official) | Core GSAP animation: tweens (to, from, fromTo), easing, stagger, defaults and responsive or reduced-motion animation with matchMedia | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-core/SKILL.md) |
+| gsap-timeline (GSAP, official) | Sequences animations with timelines: position parameter, nesting and playback control | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline/SKILL.md) |
+| gsap-scrolltrigger (GSAP, official) | Scroll-linked animation: pinned sections, scrub, parallax and trigger points with ScrollTrigger | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger/SKILL.md) |
+| gsap-plugins (GSAP, official) | Registers and uses every GSAP plugin (all free now): Flip, Draggable, SplitText, ScrollSmoother, SVG drawing and morphing, custom eases | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-plugins/SKILL.md) |
+| gsap-react (GSAP, official) | GSAP in React and Next.js with the useGSAP hook, refs, scoping and cleanup on unmount | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-react/SKILL.md) |
+| gsap-frameworks (GSAP, official) | GSAP in Vue, Nuxt, Svelte and SvelteKit: lifecycle hooks, scoped selectors and cleanup | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-frameworks/SKILL.md) |
+| gsap-performance (GSAP, official) | Keeps GSAP animation smooth: transforms over layout, batching, will-change and avoiding jank | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-performance/SKILL.md) |
+| gsap-utils (GSAP, official) | The gsap.utils helpers: clamp, mapRange, interpolate, random, snap, toArray, wrap and pipe | `greensock/gsap-skills` | ✅ | [SKILL.md](https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-utils/SKILL.md) |
+| lenis (Lenis, official) | Smooth "buttery" scroll from the Lenis authors: setup for vanilla JS, React, Next.js, Vue and Nuxt, GSAP ScrollTrigger sync, anchors, nested scroll, snap, page transitions and reduced motion | `darkroomengineering/lenis` | ✅ | [SKILL.md](https://github.com/darkroomengineering/lenis/blob/5d74a656fb5519089dd6346edc8e5595e94f91d1/skills/lenis/SKILL.md) |
+| react-bits (community, not by React Bits) | Adds, customises and contributes animated components from React Bits (text effects, backgrounds, interactive UI) with Tailwind, GSAP, Three.js and Motion | `akillness/jeo-skills` | ✅ | [SKILL.md](https://github.com/akillness/jeo-skills/blob/53d7c146b63f35003af997f61b9183c5443aee6d/.agent-skills/react-bits/SKILL.md) |
 
 
 <sub>[↑ Back to phases](#phases)</sub>
@@ -445,4 +456,4 @@ Build these with skill-creator.
 
 ---
 
-<p align="center"><sub>Section 15 (sources for installed entries), section 16 (the complete 1,627-skill catalog by repository), section 17 (scope and verification) and the security scan report live in <a href="CATALOG.md">CATALOG.md</a>.</sub></p>
+<p align="center"><sub>Section 15 (sources for installed entries), section 16 (the complete 1,637-skill catalog by repository), section 17 (scope and verification) and the security scan report live in <a href="CATALOG.md">CATALOG.md</a>.</sub></p>
