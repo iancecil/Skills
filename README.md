@@ -4,8 +4,8 @@ Every agent skill needed to take software from idea to full deployment, grouped 
 
 - **Sources searched:** [Skills Directory](https://www.skillsdirectory.com), [skills.sh](https://www.skills.sh), [claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection), GitHub and PyPI.
 - **Updated:** 5 November 2026. The 19 requested repositories were enumerated directly through GitHub. Existing star counts (★), install counts and older links are retained from the original README and were not revalidated.
-- **16 December 2026 update:** Caveman, UI UX Pro Max and Brad Bonanno's claude-video added as catalog repositories 16.20–16.22, and 103 rows from Caveman, UI UX Pro Max, claude-video, Superpowers, Ponytail and ECC placed into the phase sections 1–13. Every newly placed skill was scanned with NVIDIA SkillSpector and Cisco AI Skill Scanner; see [Security scans](#security-scans-16-december-2026).
-- **Expanded catalog:** 1,623 individually listed file-based skills from 22 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](#16-requested-repositories-complete-individual-skill-catalog).
+- **16 December 2026 update:** Caveman, UI UX Pro Max, Brad Bonanno's claude-video and three Refactoring UI skills added as catalog repositories 16.20–16.23, and 106 rows from Caveman, Refactoring UI, UI UX Pro Max, claude-video, Superpowers, Ponytail and ECC placed into the phase sections 1–13. Every newly placed skill was scanned with NVIDIA SkillSpector and Cisco AI Skill Scanner; see [Security scans](#security-scans-16-december-2026).
+- **Expanded catalog:** 1,626 individually listed file-based skills from 25 requested repositories, plus generated Codebase Memory guidance and 24 Impeccable commands. [Jump to catalog](#16-requested-repositories-complete-individual-skill-catalog).
 - **Installed (reported)** = marked installed in the original README; this update does not inspect your Claude installation. Public source matches and unresolved origins are documented in section 15.
 - **Original live doc (not updated by this file):** [Software Lifecycle Skills Map](https://claude.ai/artifact/MwEpaymtTqYx4GGyufkgxj)
 
@@ -141,6 +141,9 @@ The six core documents: PRD, TRD, app flow, design brief, backend schema and imp
 | ui-styling (UI UX Pro Max) | shadcn/ui and Tailwind interfaces with accessible components | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/ui-styling/SKILL.md) |
 | slides (UI UX Pro Max) | HTML presentations with Chart.js and design tokens | [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/220148514edcea428b28176f25f9b5e47c702db2/.claude/skills/slides/SKILL.md) |
 | frontend-design-direction (ECC) | Sets a design direction before production UI work | [SKILL.md](https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/skills/frontend-design-direction/SKILL.md) |
+| refactoring-ui (s0xDk) | Concrete Refactoring UI rules: constrained spacing, type, colour and shadow scales, hierarchy through weight and colour, depth through light | [SKILL.md](https://github.com/s0xDk/refactoring-ui-skill/blob/48872143abb0a8feb6d9bf58e222afbd800210b0/SKILL.md) |
+| refactoring-ui (jaywilburn) | Refactoring UI guidance from design personality and colour theory down to spacing, shadows, mobile-first layout and copy | [SKILL.md](https://github.com/jaywilburn/refactoring-ui-skill/blob/f3421560da3d01e3162cd17d91a61933bcf79b47/skills/refactoring-ui/SKILL.md) |
+| refactoring-ui (edisonmbli) | Design rulebook and review layer: checks a page against Refactoring UI rules and sets tokens; pairs with a design generator | [SKILL.md](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/skills/refactoring-ui/SKILL.md) |
 
 ## 5. Build & development
 
@@ -411,7 +414,7 @@ These links identify public definitions or clearly labelled candidates. “Insta
 
 ## 16. Requested repositories: complete individual skill catalog
 
-This section expands all 22 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
+This section expands all 25 repositories you supplied. Each distinct skill has its own row and direct source link. Existing lifecycle sections 1–14 remain above; this catalog includes skills outside software development because you requested the whole list.
 
 Copies for different agents and translations are grouped under the same logical skill. Every additional SKILL.md path is separately linked in each repository’s “Additional platform and language copies” table. Same-named skills in different plugin paths remain separate entries. Test fixtures are excluded. Commands are labelled separately from standalone skills.
 
@@ -441,8 +444,11 @@ Copies for different agents and translations are grouped under the same logical 
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 22 | Token-saving replies, compressed subagents, careful build modes and Caveman Cloud spend tools | [16.20](#repo-20) |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 7 | UI/UX design intelligence, brand, design systems, banners and slides | [16.21](#repo-21) |
 | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | 1 | Lets the agent watch a video from a link or file | [16.22](#repo-22) |
+| [s0xDk/refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill) | 1 | Refactoring UI design rules (spacing, type, colour and hierarchy) | [16.23](#repo-23) |
+| [jaywilburn/refactoring-ui-skill](https://github.com/jaywilburn/refactoring-ui-skill) | 1 | Refactoring UI design rules (spacing, type, colour and hierarchy) | [16.23](#repo-23) |
+| [edisonmbli/refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill) | 1 | Refactoring UI design rules (checked and set up as a review layer) | [16.23](#repo-23) |
 
-**Total: 1,623 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
+**Total: 1,626 distinct file-based skills**, plus the generated `codebase-memory` skill documented below and 24 Impeccable commands. Counts describe this snapshot, not an installation recommendation.
 
 <a id="repo-1"></a>
 
@@ -3192,10 +3198,23 @@ Needs yt-dlp and ffmpeg. It reads GEMINI, GROQ or OPENAI keys from your environm
 | --- | --- | --- | --- |
 | watch | `skills/watch` | Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback), and hands the result to the agent so it can answer questions about what's in the video. With a Gemini API key, Google's agentic video… | [SKILL.md](https://github.com/bradautomates/claude-video/blob/03ceb42f7fa2c4439aca01752118044baabffb8f/skills/watch/SKILL.md) |
 
+
+<a id="repo-23"></a>
+
+### 16.23. Refactoring UI skills (three repositories)
+
+Three separate skills distil *Refactoring UI* by Adam Wathan and Steve Schoger. Each is a single skill; install one, not all three, because they overlap. A fourth, gnurio/refactoring-ui-plugin, is "all rights reserved" and is not listed.
+
+| Skill | Repository | Licence | What it does | Definition |
+| --- | --- | --- | --- | --- |
+| refactoring-ui | [s0xDk/refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill/tree/48872143abb0a8feb6d9bf58e222afbd800210b0) | MIT, by s13k | Concrete Refactoring UI rules: constrained spacing, type, colour and shadow scales, hierarchy through weight and colour, depth through light | [SKILL.md](https://github.com/s0xDk/refactoring-ui-skill/blob/48872143abb0a8feb6d9bf58e222afbd800210b0/SKILL.md) |
+| refactoring-ui | [jaywilburn/refactoring-ui-skill](https://github.com/jaywilburn/refactoring-ui-skill/tree/f3421560da3d01e3162cd17d91a61933bcf79b47) | MIT, by Jason Wilburn | Refactoring UI guidance from design personality and colour theory down to spacing, shadows, mobile-first layout and copy | [SKILL.md](https://github.com/jaywilburn/refactoring-ui-skill/blob/f3421560da3d01e3162cd17d91a61933bcf79b47/skills/refactoring-ui/SKILL.md) |
+| refactoring-ui | [edisonmbli/refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill/tree/6a699669ce391c7901ca74a9935bc3641eceb496) | MIT, by Edison Li | Design rulebook and review layer: checks a page against Refactoring UI rules and sets tokens; pairs with a design generator | [SKILL.md](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/skills/refactoring-ui/SKILL.md) |
+
 ## 17. Inventory scope and verification
 
 - **Checked:** 5 November 2026, using GitHub repository trees and the opening metadata of every cataloged file-based skill.
-- **16 December 2026:** repositories 16.20–16.22 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
+- **16 December 2026:** repositories 16.20–16.23 enumerated at the pinned commits above; ECC and Ponytail re-checked for newer skills. Phase-section rows added on this date link to those newer commits.
 - **Scope:** all 19 newly requested repositories. The original lifecycle map is retained; unrelated umbrella repositories already in that map were not exhaustively expanded or re-audited in this update.
 - **Completeness:** all 19 recursive tree responses reported `truncated: false`. They contained **2,378 SKILL.md paths**; **4 test-fixture paths** were excluded. The remaining paths are all linked, either in the main skill tables or their additional-copy tables.
 - **Logical skills:** **1,593** file-based entries. Platform and translated copies share an entry; distinct plugin paths keep separate entries. The installer-generated `codebase-memory` skill is additional and linked to its documented setup, since no standalone source file exists in its repository tree.
@@ -3228,6 +3247,7 @@ Every skill added or placed on 16 December 2026 was scanned at the commit it is 
 | Superpowers | 15 | 13 safe; `brainstorming`, `writing-skills` CRITICAL | `writing-skills` 100; `systematic-debugging` 77; `brainstorming` 52; `subagent-driven-development` 49; rest low | False positives. `brainstorming` opens a browser only when you ask, and its preview server listens on 127.0.0.1 with a key; `writing-skills` runs Graphviz `dot`; the rest are words in the instructions. |
 | Ponytail | 7 | All safe | All low | Clean. |
 | ECC (the 48 placed skills) | 48 | 44 safe; `continuous-learning-v2` CRITICAL; `tdd-workflow`, `docker-patterns`, `github-ops` HIGH | `continuous-learning-v2` 100; `remotion-video-creation` 68; `git-workflow` 52; 4 between 41 and 44; rest low (scanned in two runs, because SkillSpector stops at 32 skills per run) | False positives, plus one note. `continuous-learning-v2`'s network check is a guard that blocks private addresses; `curl \| sh` appears only in warnings telling you not to use it; the connection string and force-push examples are labelled placeholders or "bad" examples; `safety-guard` and `security-scan` list dangerous commands so they can warn about them; `remotion-video-creation` points to its own rule files and an example API call. `web-perimeter-owasp-2025-audit` sends real test requests, so point it only at sites you own. Note: when you turn on `continuous-learning-v2`, its hooks log tool use on your machine and an optional background observer calls the `claude` CLI, which uses your plan's usage. The observer is off by default. |
+| Refactoring UI (s0xDk, jaywilburn, edisonmbli) | 3 | s0xDk, jaywilburn safe; edisonmbli CRITICAL | s0xDk, jaywilburn 0; edisonmbli 47 | Clean, plus one checked flag. edisonmbli's flag is a path-traversal rule on `scripts/emit_tokens.py`, which writes tokens to an output folder you choose yourself, so it is a false positive. gnurio/refactoring-ui-plugin is "all rights reserved" and was not added. |
 
 **Real concerns to weigh before installing**
 
@@ -3235,4 +3255,4 @@ Every skill added or placed on 16 December 2026 was scanned at the commit it is 
 - **API keys in `.env` files**: claude-video's `watch` and UI UX Pro Max's `design` read keys from `.env` files to call outside APIs. Keep only the keys you mean them to use in those files.
 - **ECC `continuous-learning-v2`**: local logging hooks and an optional background observer that spends usage, as above.
 
-**Refactoring UI** was searched but not added, because four different repositories use the name. Scans of the candidates: s0xDk/refactoring-ui-skill (MIT) and jaywilburn/refactoring-ui-skill (MIT) were clean in both scanners; edisonmbli/refactoring-ui-skill (MIT) scored 47 in SkillSpector and CRITICAL in Cisco for a path-traversal rule on an output folder you choose yourself, which is a false positive; gnurio/refactoring-ui-plugin is "all rights reserved" and was not scanned.
+**Refactoring UI:** all three openly licensed versions were added (16.23 and phase 4). They overlap, so install only one.
